@@ -36,6 +36,37 @@ def seat_brakes(doc, line):
     finally:
         A.load_spline = _ls
 RL.seat_brakes = seat_brakes
+
+# Korea (lesson 7): Pajko's gates fan round the T3 hairpin (gate 60's normal swings ~50 deg from its neighbours') and
+# his racing limit there is 0.44 m inside his track limit, so reline's move_gates asserted on the solved line, which
+# keeps 1.47 m of asphalt on the inside (its own normals). The kerb margin is margin3's to judge (the collision's
+# surfaces), not the author's racing corridor: here a gate's racing limit is widened just enough to hold the line
+# (0.05 m), never past its track limit; every widening is counted in reline_info's "racing_limits_widened".
+import inspect, textwrap
+_src = textwrap.dedent(inspect.getsource(RL.move_gates))
+_old = '        assert lims["left_racing_limit"] < 0 < lims["right_racing_limit"], (gid, lims)\n'
+_new = ('''        if not (lims["left_racing_limit"] < 0 < lims["right_racing_limit"]):
+            for wp in g.find("waypoints").elements():
+                t_ = wp.get("type")
+                if t_ == "left_racing_limit" and lims[t_] >= 0:
+                    wp.set("length", f"{max(-0.05, lims['left_track_limit'] + 0.01):.4f}")
+                if t_ == "right_racing_limit" and lims[t_] <= 0:
+                    wp.set("length", f"{min(0.05, lims['right_track_limit'] - 0.01):.4f}")
+            WIDENED.append((gid, {k_: round(v_, 2) for k_, v_ in lims.items()}))
+            lims = {wp.get("type"): float(wp.get("length")) for wp in g.find("waypoints").elements()}
+            assert lims["left_track_limit"] < 0 < lims["right_track_limit"], (gid, lims)
+            assert lims["left_racing_limit"] < 0 < lims["right_racing_limit"], (gid, lims)
+''')
+assert _old in _src
+WIDENED = []
+RL.WIDENED = WIDENED
+exec(compile(_src.replace(_old, _new), RL.__file__, "exec"), RL.__dict__)
+_build = RL.build
+def _build_w(*a, **k):
+    res, rep = _build(*a, **k)
+    rep["racing_limits_widened"] = list(RL.WIDENED)
+    return res, rep
+RL.build = _build_w
 # Portimao, like Istanbul Park and Sepang, has its author's corner zones (12) and brake lines (15), not KMT's generated one-corner-per-brake-line
 # layout that route12.fix_corners rebuilds: keep the zones, seat the brake lines on the new line's apexes
 import kuwaitpkg.route12 as R12
