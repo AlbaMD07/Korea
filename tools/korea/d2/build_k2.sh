@@ -25,7 +25,7 @@ python3 -c "import json;d=json.load(open('$W/similar.json'))['distance'];json.du
 (cd $K/package && $PY $R/tools/korea/d2/full_build.py)                      # round 2: EA braking, team gaps
 for f in manifest.json ui mipmaps; do cp -r work/k1/package/$f $W/fixed/package/; done
 rm -rf $W/fixed_unlevelled && mv $W/fixed $W/fixed_unlevelled
-$PY $D/ai_level.py $W/fixed_unlevelled/package $W/fixed/package ${LEVEL:-1.0}   # top step into EA's p10-p90 (set after a look)
+$PY $D/ai_level.py $W/fixed_unlevelled/package $W/fixed/package ${LEVEL:-1.0}   # K2: 1.0 (top step 1.125, inside EA's 1.101-1.130: ai_audit)
 (cd $K/package && $PY $R/tools/korea/d2/fom_origin.py $R/$W/fixed/package)    # Aragon 48
 (cd $K/package && $PY $R/tools/korea/d2/fom_shift_korea.py $R/$W/fixed/package $R/$W/fixed_fom/package)
 rm -rf $W/fixed && mv $W/fixed_fom $W/fixed
@@ -33,3 +33,12 @@ rm -rf $W/fixed && mv $W/fixed_fom $W/fixed
 (cd $K/package && $PY $R/tools/korea/d2/finish_d2.py $V)
 $PY tools/korea/d2/brake_cap_korea.py $W/d2/package $W/d2cap/package
 $PY tools/korea/d2/retable.py $W/d2cap/package
+# lesson 8: fom_gate (Aragon's, EA's measure) found the 2025 fom_car 25 m late at T5 where fom_shift read 0: a forced pass
+rm -rf $W/k2fom $W/k2cap
+(cd $K/package && FOM_FORCE='{"f1_2025_vehicle_package": {"c2589": 25}}' $PY $R/tools/korea/d2/fom_shift_korea.py $R/$W/d2cap/package $R/$W/k2fom/package)
+$PY tools/korea/d2/brake_cap_korea.py $W/k2fom/package $W/k2cap/package
+$PY tools/korea/d2/retable.py $W/k2cap/package
+$PY tools/korea/apply_values.py $W/k2cap/package                              # data/korea_values.json (Texas's downforce)
+$PY ../MotorLand-Aragon/tools/aragon/fom_gate.py $W/k2cap/package/korea.erp
+$PY $D/pace_gate.py $W/k2cap/package/korea.erp data/ai_pace_reference.json
+$PY tools/korea/make_swofty_korea.py $W/k2cap/package work/k2/out $V addon/README.txt

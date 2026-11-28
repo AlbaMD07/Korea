@@ -1,0 +1,379 @@
+{
+ "vp_origin_m": 40.6,
+ "overtake_corner_route_m": 430,
+ "corners": [
+  [
+   430,
+   "corner_type_3"
+  ],
+  [
+   1729,
+   "corner_type_3"
+  ],
+  [
+   2454,
+   "corner_type_3"
+  ],
+  [
+   2594,
+   "corner_type_3"
+  ],
+  [
+   2689,
+   "corner_type_3"
+  ],
+  [
+   3103,
+   "corner_type_1"
+  ],
+  [
+   3283,
+   "corner_type_1"
+  ],
+  [
+   3543,
+   "corner_type_2"
+  ],
+  [
+   3733,
+   "corner_type_3"
+  ],
+  [
+   4148,
+   "corner_type_2"
+  ],
+  [
+   4248,
+   "corner_type_2"
+  ],
+  [
+   4463,
+   "corner_type_2"
+  ],
+  [
+   4702,
+   "corner_type_2"
+  ],
+  [
+   4847,
+   "corner_type_3"
+  ]
+ ],
+ "markup": {
+  "zones": {
+   "drs_activation_1": {
+    "end_old": 0.3030687077913956,
+    "end_new": 0.2944,
+    "moved_m": -47.8
+   },
+   "drs_activation_2": {
+    "end_old": 0.0667925695551042,
+    "end_new": 0.05985,
+    "moved_m": -38.2
+   },
+   "drs_activation_3": {
+    "end_old": 0.4312071990107313,
+    "end_new": 0.42592,
+    "moved_m": -29.1
+   },
+   "x_mode_1": {
+    "end_old": 0.3030687077913956,
+    "end_new": 0.2944,
+    "moved_m": -47.8
+   },
+   "x_mode_2": {
+    "end_old": 0.0667925695551042,
+    "end_new": 0.05985,
+    "moved_m": -38.2
+   },
+   "x_mode_3": {
+    "end_old": 0.4312071990107313,
+    "end_new": 0.42592,
+    "moved_m": -29.1
+   }
+  },
+  "partial_added": [
+   "x_mode_1_partial",
+   "x_mode_2_partial",
+   "x_mode_3_partial"
+  ],
+  "ers_over_det_old": 0.88852,
+  "ers_over_act_old": 0.9307,
+  "ers_over": {
+   "detection": 0.0701,
+   "activation": 0.0901
+  },
+  "route_start_on_spline": 0.99264
+ },
+ "pit_limiter": {
+  "boxes": [
+   0.5159,
+   0.5311,
+   0.5464,
+   0.572,
+   0.6025,
+   0.628,
+   0.6585,
+   0.684,
+   0.7145,
+   0.74
+  ],
+  "old": [
+   0.27723467,
+   0.7888626
+  ],
+  "new": [
+   0.2772,
+   0.7889
+  ],
+  "length_m_old_new": [
+   456,
+   456
+  ]
+ },
+ "sound": {
+  "passby": 14,
+  "whoosh_left": 8,
+  "whoosh_right": 9,
+  "whoosh_m": {
+   "left": 1080,
+   "right": 769
+  }
+ },
+ "pit_line_speed": {
+  "line": "18",
+  "max_speed_mps": "22.222",
+  "files": 38
+ },
+ "pitpace": {
+  "910": {
+   "line_id": "18",
+   "from_gate": 343,
+   "from_s": 340.2,
+   "to_gate": 341,
+   "to_s": 240.8,
+   "fraction": 0.2703,
+   "limiter_start": 0.2772,
+   "kinks_deg": []
+  },
+  "pit_entry_corner": {
+   "id": "18",
+   "s": [
+    232.3,
+    710.4
+   ]
+  },
+  "pit_block": {
+   "samples": 180,
+   "spacing_m": 4.975,
+   "limiter_s": [
+    240.8,
+    702.6
+   ],
+   "branch_main_s": 5180.7,
+   "rejoin_main_s": 521.1,
+   "tightest_radius_m": 24.0
+  },
+  "pit_s_old_new_median": [
+   31.8,
+   33.5
+  ],
+  "entry_peak_kph_old_max": 306.0
+ },
+ "teambalance": {
+  "weights": {
+   "texas": 0.569,
+   "singapore": 0.431
+  },
+  "teams": {
+   "ferrari": {
+    "gap_before_pct": -0.317,
+    "gap_after_pct": -0.608,
+    "scatter_before_pct": 0.284,
+    "median_change_s": -0.297
+   },
+   "force_india": {
+    "gap_before_pct": 0.307,
+    "gap_after_pct": 0.231,
+    "scatter_before_pct": 0.212,
+    "median_change_s": -0.076
+   },
+   "gm_cadillac": {
+    "gap_before_pct": 0.636,
+    "gap_after_pct": 0.593,
+    "scatter_before_pct": 0.381,
+    "median_change_s": 0.031
+   },
+   "haas": {
+    "gap_before_pct": 0.361,
+    "gap_after_pct": 0.129,
+    "scatter_before_pct": 0.383,
+    "median_change_s": -0.147
+   },
+   "lotus": {
+    "gap_before_pct": 0.205,
+    "gap_after_pct": -0.017,
+    "scatter_before_pct": 0.418,
+    "median_change_s": -0.096
+   },
+   "mclaren": {
+    "gap_before_pct": -0.445,
+    "gap_after_pct": -0.675,
+    "scatter_before_pct": 0.405,
+    "median_change_s": -0.204
+   },
+   "mercedes": {
+    "gap_before_pct": -0.415,
+    "gap_after_pct": -0.543,
+    "scatter_before_pct": 0.426,
+    "median_change_s": -0.074
+   },
+   "myteam_audi": {
+    "gap_before_pct": 0.115,
+    "gap_after_pct": 0.078,
+    "scatter_before_pct": 0.385,
+    "median_change_s": -0.019
+   },
+   "myteam_ferrari": {
+    "gap_before_pct": -0.016,
+    "gap_after_pct": 0.077,
+    "scatter_before_pct": 0.347,
+    "median_change_s": 0.104
+   },
+   "myteam_honda": {
+    "gap_before_pct": -0.023,
+    "gap_after_pct": 0.038,
+    "scatter_before_pct": 0.354,
+    "median_change_s": 0.092
+   },
+   "myteam_mercedes": {
+    "gap_before_pct": -0.347,
+    "gap_after_pct": 0.028,
+    "scatter_before_pct": 0.363,
+    "median_change_s": 0.375
+   },
+   "myteam_redbull_ford": {
+    "gap_before_pct": -0.303,
+    "gap_after_pct": 0.063,
+    "scatter_before_pct": 0.346,
+    "median_change_s": 0.338
+   },
+   "redbull": {
+    "gap_before_pct": -0.201,
+    "gap_after_pct": -0.412,
+    "scatter_before_pct": 0.37,
+    "median_change_s": -0.171
+   },
+   "sauber": {
+    "gap_before_pct": 0.867,
+    "gap_after_pct": 0.219,
+    "scatter_before_pct": 0.377,
+    "median_change_s": -0.536
+   },
+   "toro_rosso": {
+    "gap_before_pct": 0.012,
+    "gap_after_pct": -0.103,
+    "scatter_before_pct": 0.331,
+    "median_change_s": -0.014
+   },
+   "williams": {
+    "gap_before_pct": -0.195,
+    "gap_after_pct": -0.338,
+    "scatter_before_pct": 0.383,
+    "median_change_s": -0.083
+   }
+  },
+  "field_median_change_s_max": 0.0
+ },
+ "wet_wear": "kept (the author's within the neighbours' range: wear_blend.json)",
+ "package_pace": {
+  "scale": {
+   "f1_2025_vehicle_package": {
+    "0.445": 1.0098,
+    "0.515": 1.0109,
+    "0.62": 1.0183,
+    "0.705": 1.0176,
+    "0.825": 1.0211,
+    "0.89": 1.0224,
+    "1.0": 1.023,
+    "0.0": 1.0098
+   },
+   "f1_2025_world_vehicle_package": {
+    "0.415": 1.0045,
+    "0.515": 1.0102,
+    "0.605": 1.0144,
+    "0.71": 1.0174,
+    "0.83": 1.022,
+    "0.89": 1.0227,
+    "1.0": 1.0238,
+    "0.0": 1.0045
+   },
+   "f2_2024_vehicle_package": {
+    "0.355": 0.9577,
+    "0.44": 0.9629,
+    "0.535": 0.9694,
+    "0.655": 0.9737,
+    "0.785": 0.9809,
+    "0.88": 0.9851,
+    "1.0": 0.9888,
+    "0.0": 0.9577
+   },
+   "f2_2025_vehicle_package": {
+    "0.355": 0.9578,
+    "0.44": 0.9632,
+    "0.535": 0.9692,
+    "0.655": 0.9734,
+    "0.785": 0.9803,
+    "0.88": 0.9847,
+    "1.0": 0.9883,
+    "0.0": 0.9578
+   },
+   "f2_2026_vehicle_package": {
+    "0.355": 0.9578,
+    "0.44": 0.9632,
+    "0.535": 0.9692,
+    "0.655": 0.9734,
+    "0.785": 0.9803,
+    "0.88": 0.9847,
+    "1.0": 0.9883,
+    "0.0": 0.9578
+   }
+  },
+  "table": {
+   "f1_2026_vehicle_package": {
+    "difficulty_ratio": "0.315,0.405,0.505,0.635,0.775,0.865,1,1,1,1",
+    "time": "99.001,98.136,97.194,95.953,94.859,94.183,93.223,92.653,92.089,91.549",
+    "mass_ratio": "1,1,1,1,1,1,1,0.974093,0.950777,0.927461"
+   },
+   "f1_2025_vehicle_package": {
+    "difficulty_ratio": "0.445,0.515,0.62,0.705,0.825,0.89,1,1,1,1",
+    "time": "97.645,96.948,96.504,95.531,94.688,94.240,93.381,92.810,92.251,91.694",
+    "mass_ratio": "1,1,1,1,1,1,1,0.977556,0.955112,0.930175"
+   },
+   "f1_2025_world_vehicle_package": {
+    "difficulty_ratio": "0.415,0.515,0.605,0.71,0.83,0.89,1,1,1,1",
+    "time": "98.991,98.342,97.729,96.883,96.082,95.577,94.687,94.116,93.548,92.982",
+    "mass_ratio": "1,1,1,1,1,1,1,0.978155,0.953883,0.932039"
+   },
+   "f2_2024_vehicle_package": {
+    "difficulty_ratio": "0.355,0.44,0.535,0.655,0.785,0.88,1,1,1,1",
+    "time": "108.396,107.704,107.118,106.076,105.322,104.675,103.748,103.125,102.498,101.873",
+    "mass_ratio": "1,1,1,1,1,1,1,0.97449,0.946429,0.918367"
+   },
+   "f2_2025_vehicle_package": {
+    "difficulty_ratio": "0.355,0.44,0.535,0.655,0.785,0.88,1,1,1,1",
+    "time": "108.406,107.743,107.098,106.047,105.255,104.638,103.701,103.079,102.480,101.844",
+    "mass_ratio": "1,1,1,1,1,1,1,0.971939,0.94898,0.918367"
+   },
+   "f2_2026_vehicle_package": {
+    "difficulty_ratio": "0.355,0.44,0.535,0.655,0.785,0.88,1,1,1,1",
+    "time": "108.406,107.743,107.098,106.047,105.255,104.638,103.701,103.079,102.480,101.844",
+    "mass_ratio": "1,1,1,1,1,1,1,0.971939,0.94898,0.918367"
+   }
+  }
+ },
+ "ers_override": {
+  "OverrideDetectionLapProgress": 0.0701,
+  "OverrideActivationLapProgress": 0.0901
+ }
+}

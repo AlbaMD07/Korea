@@ -1,0 +1,580 @@
+{
+ "line": {
+  "lap_s_line_car": 96.66,
+  "solver": "Maximum_Iterations_Exceeded",
+  "curvature_total_variation": 0.83
+ },
+ "gates": {
+  "gates_moved": 323,
+  "max_move_m": 5.39,
+  "taper_branch_gates": [
+   306,
+   19
+  ]
+ },
+ "brakes": {
+  "braking_corners": 12,
+  "lines": {
+   "0": {
+    "gate": 14,
+    "radius_m": 27.0,
+    "line_kph": 85,
+    "apex": true,
+    "moved_gates": 0
+   },
+   "1": {
+    "gate": 60,
+    "radius_m": 18.6,
+    "line_kph": 69,
+    "apex": true,
+    "moved_gates": 0
+   },
+   "2": {
+    "gate": 90,
+    "radius_m": 20.2,
+    "line_kph": 72,
+    "apex": true,
+    "moved_gates": 0
+   },
+   "3": {
+    "gate": 104,
+    "radius_m": 30.1,
+    "line_kph": 91,
+    "apex": true,
+    "moved_gates": 1
+   },
+   "4": {
+    "gate": 113,
+    "radius_m": 26.5,
+    "line_kph": 84,
+    "apex": true,
+    "moved_gates": 0
+   },
+   "5": {
+    "gate": 138,
+    "radius_m": 139.0,
+    "line_kph": 275,
+    "apex": false,
+    "moved_gates": 1
+   },
+   "6": {
+    "gate": 152,
+    "radius_m": 145.0,
+    "line_kph": 280,
+    "apex": false,
+    "moved_gates": 1
+   },
+   "7": {
+    "gate": 170,
+    "radius_m": 105.2,
+    "line_kph": 227,
+    "apex": true,
+    "moved_gates": 0
+   },
+   "8": {
+    "gate": 186,
+    "radius_m": 26.0,
+    "line_kph": 84,
+    "apex": true,
+    "moved_gates": 1
+   },
+   "9": {
+    "gate": 204,
+    "radius_m": 114.8,
+    "line_kph": 244,
+    "apex": false,
+    "moved_gates": 2
+   },
+   "10": {
+    "gate": 218,
+    "radius_m": 72.6,
+    "line_kph": 162,
+    "apex": true,
+    "moved_gates": 10
+   },
+   "11": {
+    "gate": 228,
+    "radius_m": 63.9,
+    "line_kph": 148,
+    "apex": true,
+    "moved_gates": 20
+   },
+   "12": {
+    "gate": 248,
+    "radius_m": 87.2,
+    "line_kph": 187,
+    "apex": true,
+    "moved_gates": 19
+   },
+   "13": {
+    "gate": 267,
+    "radius_m": 60.9,
+    "line_kph": 143,
+    "apex": true,
+    "moved_gates": 15
+   },
+   "14": {
+    "gate": 281,
+    "radius_m": 37.2,
+    "line_kph": 103,
+    "apex": true,
+    "moved_gates": 12
+   },
+   "15": {
+    "gate": 301,
+    "radius_m": 111.1,
+    "line_kph": 233,
+    "apex": false,
+    "moved_gates": 3
+   }
+  },
+  "corners": {
+   "kept": "author's corner zones"
+  }
+ },
+ "route": {
+  "L_old": 5511.4,
+  "L_new": 5516.9,
+  "n_main": 1105
+ },
+ "pace": {
+  "f1_2025_vehicle_package/mclaren": {
+   "records": 1152,
+   "lap_old_med": 105.5,
+   "lap_new_med": 105.61,
+   "lap_new_best": 81.63,
+   "scale_min_max": [
+    0.413,
+    1.447
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/ferrari": {
+   "records": 1152,
+   "lap_old_med": 105.99,
+   "lap_new_med": 106.1,
+   "lap_new_best": 81.7,
+   "scale_min_max": [
+    0.405,
+    1.433
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/fom_car": {
+   "records": 576,
+   "lap_old_med": 111.82,
+   "lap_new_med": 111.93,
+   "lap_new_best": 91.4,
+   "scale_min_max": [
+    0.416,
+    1.104
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/force_india": {
+   "records": 1152,
+   "lap_old_med": 105.99,
+   "lap_new_med": 106.1,
+   "lap_new_best": 82.15,
+   "scale_min_max": [
+    0.408,
+    1.445
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/haas": {
+   "records": 1152,
+   "lap_old_med": 106.66,
+   "lap_new_med": 106.77,
+   "lap_new_best": 82.01,
+   "scale_min_max": [
+    0.406,
+    1.419
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/lotus": {
+   "records": 1152,
+   "lap_old_med": 106.56,
+   "lap_new_med": 106.67,
+   "lap_new_best": 81.84,
+   "scale_min_max": [
+    0.404,
+    1.437
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/mercedes": {
+   "records": 1152,
+   "lap_old_med": 105.73,
+   "lap_new_med": 105.84,
+   "lap_new_best": 81.96,
+   "scale_min_max": [
+    0.413,
+    1.443
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/myteam_ferrari": {
+   "records": 1152,
+   "lap_old_med": 106.4,
+   "lap_new_med": 106.51,
+   "lap_new_best": 81.49,
+   "scale_min_max": [
+    0.402,
+    1.466
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/myteam_honda": {
+   "records": 1152,
+   "lap_old_med": 106.28,
+   "lap_new_med": 106.39,
+   "lap_new_best": 81.36,
+   "scale_min_max": [
+    0.406,
+    1.472
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/myteam_mercedes": {
+   "records": 1152,
+   "lap_old_med": 106.26,
+   "lap_new_med": 106.36,
+   "lap_new_best": 81.52,
+   "scale_min_max": [
+    0.405,
+    1.464
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/myteam_renault": {
+   "records": 1152,
+   "lap_old_med": 106.43,
+   "lap_new_med": 106.54,
+   "lap_new_best": 81.46,
+   "scale_min_max": [
+    0.397,
+    1.467
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/redbull": {
+   "records": 1152,
+   "lap_old_med": 105.46,
+   "lap_new_med": 105.57,
+   "lap_new_best": 81.69,
+   "scale_min_max": [
+    0.416,
+    1.444
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/sauber": {
+   "records": 1152,
+   "lap_old_med": 106.45,
+   "lap_new_med": 106.56,
+   "lap_new_best": 82.17,
+   "scale_min_max": [
+    0.413,
+    1.433
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/toro_rosso": {
+   "records": 1152,
+   "lap_old_med": 106.47,
+   "lap_new_med": 106.58,
+   "lap_new_best": 82.18,
+   "scale_min_max": [
+    0.406,
+    1.421
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_vehicle_package/williams": {
+   "records": 1152,
+   "lap_old_med": 105.95,
+   "lap_new_med": 106.06,
+   "lap_new_best": 81.88,
+   "scale_min_max": [
+    0.413,
+    1.446
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2025_world_vehicle_package/world_car": {
+   "records": 1152,
+   "lap_old_med": 108.25,
+   "lap_new_med": 108.36,
+   "lap_new_best": 83.78,
+   "scale_min_max": [
+    0.4,
+    1.36
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/ferrari": {
+   "records": 1188,
+   "lap_old_med": 108.78,
+   "lap_new_med": 108.89,
+   "lap_new_best": 84.64,
+   "scale_min_max": [
+    0.398,
+    1.374
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/fom_car": {
+   "records": 612,
+   "lap_old_med": 115.05,
+   "lap_new_med": 115.17,
+   "lap_new_best": 93.61,
+   "scale_min_max": [
+    0.408,
+    1.068
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/force_india": {
+   "records": 1188,
+   "lap_old_med": 109.47,
+   "lap_new_med": 109.59,
+   "lap_new_best": 84.95,
+   "scale_min_max": [
+    0.398,
+    1.36
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/gm_cadillac": {
+   "records": 1188,
+   "lap_old_med": 109.89,
+   "lap_new_med": 110.01,
+   "lap_new_best": 85.45,
+   "scale_min_max": [
+    0.4,
+    1.328
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/haas": {
+   "records": 1188,
+   "lap_old_med": 109.48,
+   "lap_new_med": 109.59,
+   "lap_new_best": 85.61,
+   "scale_min_max": [
+    0.399,
+    1.342
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/lotus": {
+   "records": 1188,
+   "lap_old_med": 109.3,
+   "lap_new_med": 109.41,
+   "lap_new_best": 84.91,
+   "scale_min_max": [
+    0.398,
+    1.351
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/mclaren": {
+   "records": 1188,
+   "lap_old_med": 108.54,
+   "lap_new_med": 108.65,
+   "lap_new_best": 84.11,
+   "scale_min_max": [
+    0.403,
+    1.375
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/mercedes": {
+   "records": 1188,
+   "lap_old_med": 108.68,
+   "lap_new_med": 108.79,
+   "lap_new_best": 84.38,
+   "scale_min_max": [
+    0.403,
+    1.364
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/myteam_audi": {
+   "records": 1188,
+   "lap_old_med": 109.32,
+   "lap_new_med": 109.43,
+   "lap_new_best": 84.71,
+   "scale_min_max": [
+    0.4,
+    1.383
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/myteam_ferrari": {
+   "records": 1188,
+   "lap_old_med": 109.15,
+   "lap_new_med": 109.26,
+   "lap_new_best": 84.49,
+   "scale_min_max": [
+    0.4,
+    1.381
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/myteam_honda": {
+   "records": 1188,
+   "lap_old_med": 109.19,
+   "lap_new_med": 109.3,
+   "lap_new_best": 84.52,
+   "scale_min_max": [
+    0.399,
+    1.38
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/myteam_mercedes": {
+   "records": 1188,
+   "lap_old_med": 108.84,
+   "lap_new_med": 108.95,
+   "lap_new_best": 84.03,
+   "scale_min_max": [
+    0.401,
+    1.403
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/myteam_redbull_ford": {
+   "records": 1188,
+   "lap_old_med": 108.91,
+   "lap_new_med": 109.02,
+   "lap_new_best": 84.27,
+   "scale_min_max": [
+    0.399,
+    1.38
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/redbull": {
+   "records": 1188,
+   "lap_old_med": 108.73,
+   "lap_new_med": 108.84,
+   "lap_new_best": 84.5,
+   "scale_min_max": [
+    0.407,
+    1.358
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/sauber": {
+   "records": 1188,
+   "lap_old_med": 109.9,
+   "lap_new_med": 110.01,
+   "lap_new_best": 85.53,
+   "scale_min_max": [
+    0.401,
+    1.335
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/toro_rosso": {
+   "records": 1188,
+   "lap_old_med": 108.95,
+   "lap_new_med": 109.06,
+   "lap_new_best": 84.92,
+   "scale_min_max": [
+    0.405,
+    1.361
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f1_2026_vehicle_package/williams": {
+   "records": 1188,
+   "lap_old_med": 108.83,
+   "lap_new_med": 108.94,
+   "lap_new_best": 84.16,
+   "scale_min_max": [
+    0.406,
+    1.374
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f2_2024_vehicle_package/f2_car": {
+   "records": 576,
+   "lap_old_med": 121.32,
+   "lap_new_med": 121.45,
+   "lap_new_best": 100.68,
+   "scale_min_max": [
+    0.374,
+    0.921
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f2_2025_vehicle_package/f2_car": {
+   "records": 576,
+   "lap_old_med": 121.32,
+   "lap_new_med": 121.45,
+   "lap_new_best": 100.68,
+   "scale_min_max": [
+    0.374,
+    0.921
+   ],
+   "records_at_scale_limit": 0
+  },
+  "f2_2026_vehicle_package/f2_car": {
+   "records": 576,
+   "lap_old_med": 121.32,
+   "lap_new_med": 121.45,
+   "lap_new_best": 100.68,
+   "scale_min_max": [
+    0.374,
+    0.921
+   ],
+   "records_at_scale_limit": 0
+  }
+ },
+ "racing_limits_widened": [
+  [
+   60,
+   {
+    "left_racing_limit": -5.76,
+    "right_racing_limit": -0.3,
+    "left_track_limit": -13.32,
+    "right_track_limit": 0.15,
+    "racing_line": 0.0
+   }
+  ],
+  [
+   124,
+   {
+    "left_racing_limit": 0.45,
+    "right_racing_limit": 6.49,
+    "left_track_limit": -5.86,
+    "right_track_limit": 7.28,
+    "racing_line": 0.0
+   }
+  ],
+  [
+   143,
+   {
+    "left_racing_limit": 0.36,
+    "right_racing_limit": 6.45,
+    "left_track_limit": -3.33,
+    "right_track_limit": 9.79,
+    "racing_line": 0.0
+   }
+  ],
+  [
+   144,
+   {
+    "left_racing_limit": 0.4,
+    "right_racing_limit": 6.36,
+    "left_track_limit": -3.29,
+    "right_track_limit": 9.95,
+    "racing_line": 0.0
+   }
+  ]
+ ]
+}

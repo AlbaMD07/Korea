@@ -1,0 +1,2 @@
+blocking surfaces: {}
+4837 points; free asphalt min 1.4 m; under 1.4 m at 0

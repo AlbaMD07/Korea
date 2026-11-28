@@ -17,14 +17,14 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | The copy slot's values said wrong things: direction, pole side, tyres, date, weather, crowd colours (KMT H98; Dubai 104, 125, 132) | field by field against all stock rows (`data/korea_values.json`) | K1: direction ccw, pole right, position, weather, daylight, crowd colours, date, sprint → default, names, stats, length, corners |
 | The slider and `lb_min_time` were the copy slot's (Dubai 66–67; Aragón 25) | `slider_check.py`: slider ÷ own records −0.5..+0.8% | done: FAIL (F1 2026 +5.5–6.0%); `lb_min_time` K1 from the slider; both again in K2 |
 | Swofty refused number values (Dubai 114; KMT 16) | every op and override value a string | K1 |
-| Swofty didn't apply `track_overrides` (Dubai 75, 104; Aragón 28) | every value also a `db.set`; op check | K1: 619 values, 0 miss Zandvoort's rows (`opcheck_zandvoort.py`); `opcheck` on the user's database needs it |
+| Swofty didn't apply `track_overrides` (Dubai 75, 104; Aragón 28) | every value also a `db.set`; op check | K2: `opcheck` on the user's database, ops re-pointed at Zandvoort's rows: 349, 0 problems (lesson 10); `dbcheck` 0 |
 | Swofty addon shape (Dubai 70; Aragón 26) | x.y.z, `track.<name>`, minimal `swofty.json`, README inside | K1 |
 | One install per code (community §2) | README: remove Pajko's own Korea addon first | K1 |
 | Missing mode worlds crashed a career weekend (KMT H84) | a world for every mode | K1: 12 worlds (was 8) |
 | Garage set per mode (Dubai 68; Aragón 25) | a set per mode world | done: PASS |
 | An author's figures carried unchecked (Korea 3) | length, corners from the package and the official figures | K1 |
 | Database fields left at the copy slot's that are not cosmetic: crowded rules, the broadcast map video (Dubai 132) | every field against all stock rows; crowded rules permanent-circuit | done: crowded rules Zandvoort's = 20/20/20 (fine); map video Zandvoort's (known issue) |
-| Inherited figures never re-derived: fuel (Dubai 132) | KMT's fuel rule on the AI's lap | open: K2 (Pajko's own figures; thin 2026 margin) |
+| Inherited figures never re-derived: fuel (Dubai 132) | KMT's fuel rule on the AI's lap | open: KMT's fuel rule not yet run (Pajko's figures kept; `dbcheck` clean) |
 
 ## Package contents
 
@@ -43,21 +43,21 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 
 | Mistake (source) | Check on Korea | Status |
 |---|---|---|
-| Records laid out from gate 0 (community 1; Aragón 48) | `origin_test` ±10 m, every package including `fom_car` (`fom_gate`) | done: FAIL −30 m; K2 |
-| A generated car model (community 3) | `grip.py`; byte compare with EA's | McLaren 2026 tables read as Bahrain's (294.4 / 289.2 / 339.3); byte compare needs EA |
-| One braking factor for every speed and difficulty (community 12) | braking by difficulty × speed band | done: FAIL (38.7–39.4 at every step); K2 |
+| Records laid out from gate 0 (community 1; Aragón 48) | `origin_test` ±10 m, every package including `fom_car` (`fom_gate`) | K2: −2 m PASS; `fom_gate` PASS both packages (lesson 8) |
+| A generated car model (community 3) | `grip.py`; byte compare with EA's | K2: every team's 7 table types replaced by Bahrain's (38 folders) |
+| One braking factor for every speed and difficulty (community 12) | braking by difficulty × speed band | K2: 23.5 → 35.9 m/s² (EA 23.7 → 37.3) |
 | A calibration lost in a rebuild (Dubai 47) | `pace_gate.py` reference | K1: reference = 1.0.0 (84.45 / 96.13 s), PASS |
-| Level judged by lint only (Dubai 17, 65) | `ai_difficulty` against 28 EA tracks | done: FAIL (top step 1.088 < p10 1.101); K2 |
-| Records over the car's braking (Dubai 56; Delhi 16) | `ai.pace`; `brake_cap` last | done: FAIL (1.73× by ai_audit, 7.22× by lint); K2 |
+| Level judged by lint only (Dubai 17, 65) | `ai_difficulty` against 28 EA tracks | K2: top step 1.125, 0.635 1.160, inside EA's band (factor 1.0, lesson 9) |
+| Records over the car's braking (Dubai 56; Delhi 16) | `ai.pace`; `brake_cap` last | K2: at most 0.99×; lint `ai.pace` PASS |
 | Spikes (Dubai 66) | no step > 40 km/h | done: PASS (18.1) |
-| The generic car braking late (Dubai 73; Aragón 48; Delhi 14) | onset of every package within 7.5 m; `fom_gate` | done: FAIL (2025 / F2 5–60 m early; Ferrari 2026 +65 m at one complex); K2 |
+| The generic car braking late (Dubai 73; Aragón 48; Delhi 14) | onset of every package within 7.5 m; `fom_gate` | K2: `fom_gate` PASS; onsets WARN (2025 McLaren +20 m in the T11–T12 complex, F2 +10 m) |
 | Braking modifiers ≠ 1.0; curvature outside 0.81–1.50 (Dubai 66) | every brake-line setting | open: K2 |
 | Safety car brake lines by order, not corner (KMT H102 / 115) | curvature per corner by radius (`sc_brakes.py`) | open: K2 |
 | No brake line where a human brakes (Dubai 64) | every braking corner has a line | open: K2 |
 | Slider and `lb_min_time` taken for pace levers (Dubai 116–122) | race pace only through records, confirmed by a race | rule |
 | One race judged a lever (KMT 17, 21) | laps 2–5, the AI's own laps | rule |
 | A new line left the pit route on the old one (community §2) | `pit_drift.py` after the solve | open: K2 |
-| Kerb margins measured on paint (community 5; Delhi 10, 12) | `margin_line.py` / `margin3`, apex round 2 | done: FAIL, 1,083 m under 1.4 m; K2 |
+| Kerb margins measured on paint (community 5; Delhi 10, 12) | `margin_line.py` / `margin3`, apex round 2 | K2: 0 points under 1.4 m (two rounds; lessons 6, 7) |
 | Pit lines numbered among the track's (Delhi 11) | where each brake line's gate lies | open: K2 |
 | A capped solve (Delhi 13) | accepted only when the gates pass | open: K2 |
 | Two EA yardsticks of the level disagree (Delhi 15) | Dubai's records ÷ physics wins | rule |
@@ -71,8 +71,8 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | Five builds of theory before the game's rule was measured (Dubai 42–48) | the user's own braking (`cue_race.py`) | needs a race on K2 |
 | A cue shift took in another corner (Dubai 50) | every unmoved apex at its unshifted speed | K3 |
 | Exit restore broke the rule's slowest point (Delhi 18) | no exit restore where it moves the slowest point | K3 |
-| Line display late (Dubai 18) | `drl` ahead of every braking zone | done: FAIL (none before 1,510 and 2,321 m); K2 |
-| Gear shown mid-corner (Dubai 53; Delhi 7) | gear zones ~150 m before braking, dense centreline | done: FAIL (81–594 m); K2 |
+| Line display late (Dubai 18) | `drl` ahead of every braking zone | K2: markup gate PASS |
+| Gear shown mid-corner (Dubai 53; Delhi 7) | gear zones ~150 m before braking, dense centreline | K2: 150 m before braking, markup gate PASS |
 | DRS / straight-mode ends (community §2) | end inside the braking zone | open: K2 |
 | Overtake points (community §2) | EA's rule | open: K2 |
 | Measured in route metres after `vporigin.install` (Delhi 8) | timing-line metres first | rule |

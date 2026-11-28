@@ -116,7 +116,8 @@ nothing is proposed until it is asked for.
 1. **K1 (built, 1.1.0): loads and holds.** The worlds; the collision re-celled under the limit; Korea's own names,
    stats and database values; the ERS race cap; every value a string, every value a `db.set`. Needs nothing from the
    user.
-2. **K2: the AI at EA's standard** (Delhi D2's recipe, `tools/korea/d2/`). **Needs EA's game files.** The car model
+2. **K2 (built, 1.2.0): the AI at EA's standard** (Delhi D2's recipe, `tools/korea/d2/build_k2.sh`; `builds/k2/NOTES.md`:
+   every §4 FAIL above now passes EA's figures). The car model
    byte-checked; the line solved at 1.5 m (`margin3` 0 under 1.4 m); records re-timed from the timing line with EA's
    braking by difficulty; the level into EA's band; packages, team gaps, slider, `lb_min_time`, ERS (qualifying cap,
    deploy), fuel, the pit limiter and limit, overtake point, `drl` and gear zones, DRS / straight-mode ends, pit pace.

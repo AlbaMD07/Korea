@@ -5,7 +5,7 @@ moved earlier by its lateness (5 m steps), its slowest point and speed kept (Dub
 a first try with cue_shift's whole-corner warp moved the apex too: fom 1.13x McLaren's corner speed), never faster than
 its own record, the acceleration cap kept, on every fom_car record of the package.
     python fom_shift_korea.py <package dir> <out package dir>"""
-import json, shutil, sys
+import json, os, shutil, sys
 from pathlib import Path
 import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -70,6 +70,11 @@ def main(pkg, out):
     for pk in PACKAGES:
         lt = late(res, pk, L)
         shifts = {c: 5.0 * round(d / 5.0) for c, (x, d, o) in lt.items() if d > LATE_M}
+        # Korea (lesson 8): where this measure and Aragon's fom_gate disagree, fom_gate's is EA's (Delhi lesson 14);
+        # FOM_FORCE='{"pk": {"c2589": 25}}' shifts a corner by fom_gate's lateness (lt keys of this package)
+        for c, d in json.loads(os.environ.get("FOM_FORCE", "{}")).get(pk, {}).items():
+            if c in lt:
+                shifts[c] = float(d)
         rep[pk] = {"late_m": {c: round(d) for c, (x, d, o) in lt.items()}, "shift_m": shifts}
         if not shifts:
             continue

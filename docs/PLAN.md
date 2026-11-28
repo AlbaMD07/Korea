@@ -7,12 +7,14 @@
 - **Audited** from its files: `docs/reviews/KOREA_AUDIT.md`.
 - **K1 built (Swofty 1.1.0):** every mode's world, the collision under the cell limit, Korea's names, stats and
   database values. `builds/k1/NOTES.md`.
+- **EA's game files received** (28 Nov, the same zip as Delhi's). **K2 built (Swofty 1.2.0):** the AI at EA's
+  standard. `builds/k2/NOTES.md`.
 
 ## 2. Needed from the user
 
 | # | What | Why |
 |---|---|---|
-| 1 | **EA's game files**: the same `Dubai_game_files.zip` used for Delhi (sha256 `9a4cf336…`), as a Drive link. It holds Bahrain's archives, the AI library and `gamedatabases.2025.bin` | K2: the car-model byte check, EA's braking by difficulty, team gaps from similar tracks, ERS and fuel by rule, `dbcheck` / `opcheck`, Bahrain's markup |
+| 1 | ~~EA's game files~~ **received 28 Nov**: the same `Dubai_game_files.zip` used for Delhi (sha256 `9a4cf336…`), as a Drive link. It holds Bahrain's archives, the AI library and `gamedatabases.2025.bin` | K2: the car-model byte check, EA's braking by difficulty, team gaps from similar tracks, ERS and fuel by rule, `dbcheck` / `opcheck`, Bahrain's markup |
 | 2 | Confirm the ship code `korea` (Pajko's own; the Delhi precedent), or name a free stock code | KMT lesson 1 |
 | 3 | K1 in game: does it load in every mode (Classic, F2 previous, a previous-season My Team or story event)? The menus show Korea's names? A Time Trial lap round the whole track (the re-celled collision) | the K1 question |
 | 4 | After K2: a recorded race at difficulty 60, 5 laps or more | the cue (K3) and the AI's level in a race |
@@ -21,8 +23,7 @@
 ## 3. Build order
 
 1. **K1 (built), "does it load in every mode, hold under the car, and carry its own names and values?"**
-2. **K2, "the AI at EA's standard"**: Delhi D2's recipe (`tools/korea/d2/build_d2.sh`, copied, to adapt: K1's package
-   as the base, Korea's corners and length).
+2. **K2 (built), "the AI at EA's standard"**: `tools/korea/d2/build_k2.sh`.
 3. **K3, "the cue where the user brakes"**: from the K2 race (Delhi D3).
 4. **K4, proposed: the run-off holes** and what the user sees in game.
 

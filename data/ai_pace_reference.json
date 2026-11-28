@@ -1,8 +1,9 @@
 {
  "what": "Korea's AI pace reference (Dubai's pace_gate.py, lesson 47)",
- "mclaren_2026_top_lap_s": 84.45,
- "mclaren_2026_median_lap_s": 96.13,
+ "mclaren_2026_top_lap_s": 87.53,
+ "mclaren_2026_median_lap_s": 99.0,
  "tolerance_pct": 0.3,
- "set_from": "Pajko 1.0.0 as received (data/source.json), 28 Nov 2026",
- "reason": "K1 does not touch the AI: its records must equal 1.0.0's. The AI rebuild (K2) replaces this reference with its own, with the reason."
+ "set_from": "K2 / 1.2.0 (28 Nov 2026): EA's car model (Bahrain's, all seven table types), the line solved at 1.5 m (margin3 0 under 1.4 m), every record re-timed from the timing line with EA's braking by difficulty, team gaps from Texas and Singapore (similar.py), level factor 1.0 (top step records/physics 1.125, EA p10-p90 1.101-1.130; 0.635 1.160, EA 1.153-1.198), packages at EA's ratios, braking and acceleration capped at the car",
+ "reason": "replaces 1.0.0's reference (84.45 / 96.13 s, Pajko's records: quicker than every EA track at the top step, flat braking 38.7-39.4 m/s2 at every difficulty, up to 1.73x the car). The AI rebuild is K2's question.",
+ "previous": {"mclaren_2026_top_lap_s": 84.45, "mclaren_2026_median_lap_s": 96.13, "set_from": "Pajko 1.0.0 as received, 28 Nov 2026 (K1)"}
 }

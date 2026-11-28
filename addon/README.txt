@@ -16,14 +16,29 @@ Install
    crashed career weekends on another track (Kuwait). Grand Prix and Time Trial are not affected by that.
 
 Known issues (see docs/reviews/KOREA_AUDIT.md)
-- The AI is still Pajko's: the overtake mode gains only 3.5 km/h, braking is the same at every difficulty, its line
-  runs within 1.4 m of a kerb for about 1.1 km, and its records start 30 m off the timing line. The next build
-  rebuilds it to EA's standard (it needs EA's game files).
+- The braking cue (red) is the game's, drawn from the rebuilt AI records; it is not yet set from where you brake.
+  Race at difficulty 60 and brake at the start of red, recorded: the next build sets each corner from that.
 - 119 small gaps (0.5-1.1 m2) in the run-off ground, 1.4-15 m past the track edge: a proposal for a later build.
-- Fuel loads, pit-lane speed limit, qualifying ERS and the difficulty slider are Pajko's until the AI rebuild.
 - The track map video in the broadcast intro is Zandvoort's (no Korea video exists).
 
 Changelog
+- 1.2.0 (K2): the AI at EA's standard.
+  - EA's AI car model (Bahrain's, all seven table types) for every team.
+  - A new racing line, at least 1.4 m of asphalt each side of the car everywhere (Pajko's ran within 1.4 m of a kerb
+    for 1.1 km of the lap, on it at the worst).
+  - Every AI pace record re-timed over it from the timing line (Pajko's were 30 m off), braking by difficulty as EA's
+    AI brakes (Pajko's braked the same at every difficulty, up to 1.73x the car).
+  - Overtake mode gains 20 km/h (was 3.5); top speeds 297 / 312 / 332 km/h; the 2025 cars and F2 at EA's ratios.
+  - The AI's level inside EA's tracks' range at every difficulty (it was quicker than every EA track at the top).
+  - Team gaps from the stock tracks Korea drives most like (Texas, Singapore).
+  - The generic car (equal performance) laid out from the timing line, braking where the team cars do.
+  - Korea's own difficulty slider and leaderboard minimum (lb_min_time 86.977 s).
+  - ERS: race cap 7.97 MJ (1.42 MJ/km); qualifying cap 8.0 MJ, deploy 0.85, derate 0.3 by the net-zero rule.
+  - Line display before every braking zone; suggested gear 150 m before braking; DRS and straight-mode zones end in
+    their braking zones, with partial twins; the overtake point onto the long run from T1 to T3.
+  - Pit lane: the AI's pit pace rebuilt (Pajko's spiked to 306 km/h at the entry), the limiter line at 80 km/h with
+    the database limit, the safety car parked inside the limiter; pass-by and fence sounds by EA's rule.
+  - Downforce high, performance type high-downforce, tyre wear medium (Texas's: the nearest stock track by pace).
 - 1.1.0 (K1): every game mode has its own world (classic, F1 previous story, F1 previous My Team and F2 previous
   added); the collision re-celled to 829 cells (was 1,115, past the game's limit of about 1,024, beyond which it drops
   cells and a car falls through: the 91 past it were on the track), every triangle unchanged; Korea's own names

@@ -1,0 +1,243 @@
+{
+ "counts": {
+  "PitGarage": 24,
+  "PitBox": 12,
+  "F1Garage": 12
+ },
+ "layers": [
+  "korea-vehicles.layer",
+  "korea-vehicles_current_myteam.layer",
+  "korea-vehicles_myteam.layer"
+ ],
+ "f1garage_facing": [
+  {
+   "layer": "korea-vehicles_myteam.layer",
+   "n": 11,
+   "angle_to_travel_deg": 10.9,
+   "dist_to_route_m": 9.1
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 9,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.7
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 2,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.7
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 3,
+   "angle_to_travel_deg": 11.8,
+   "dist_to_route_m": 9.1
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 4,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.3
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 5,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.1
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 1,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.3
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 10,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 8.8
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 6,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.1
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 7,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.4
+  },
+  {
+   "layer": "korea-vehicles.layer",
+   "n": 8,
+   "angle_to_travel_deg": 11.7,
+   "dist_to_route_m": 9.0
+  },
+  {
+   "layer": "korea-vehicles_current_myteam.layer",
+   "n": 12,
+   "angle_to_travel_deg": 11.8,
+   "dist_to_route_m": 16.8
+  }
+ ],
+ "paths_checked": 25,
+ "paths_blocked": {},
+ "paths_without_box": [],
+ "pit_gates": {
+  "n": 76,
+  "height_over_ground_m": [
+   -0.086,
+   0.015,
+   0.017
+  ],
+  "off_by_more_than_0.1m": 0,
+  "max_grade_pct": 2.5
+ },
+ "markup": [
+  {
+   "name": "trackmarkup_audio_pit_entrance",
+   "spline": "pit_1",
+   "start": "0.25",
+   "end": "0.417",
+   "types": [
+    "aud_env_zone"
+   ]
+  },
+  {
+   "name": "trackmarkup_audio_pit_main",
+   "spline": "pit_1",
+   "start": "0.417",
+   "end": "0.6983",
+   "types": [
+    "aud_env_zone"
+   ]
+  },
+  {
+   "name": "trackmarkup_audio_pit_exit",
+   "spline": "pit_1",
+   "start": "0.6983",
+   "end": "0.78",
+   "types": [
+    "aud_env_zone"
+   ]
+  },
+  {
+   "name": "safety_car_pit",
+   "spline": "maintrack",
+   "start": "0.8112587",
+   "end": "0.94876873",
+   "types": [
+    "safety_car_pit"
+   ]
+  },
+  {
+   "name": "ai_override_pityield",
+   "spline": "maintrack",
+   "start": "0.7747625",
+   "end": "0.8567625",
+   "types": [
+    "pit_ai_yield"
+   ]
+  },
+  {
+   "name": "lockup_zone_pit",
+   "spline": "pit_1",
+   "start": "0.3889",
+   "end": "0.41885",
+   "types": [
+    "canned_event_wheel_lockup"
+   ]
+  },
+  {
+   "name": "pit_trigger_ai",
+   "spline": "pit_1",
+   "start": "0",
+   "end": "1",
+   "types": [
+    "ai_pit_trigger"
+   ]
+  },
+  {
+   "name": "pit_trigger_player",
+   "spline": "pit_1",
+   "start": "0.27723467",
+   "end": "0.8760687",
+   "types": [
+    "plr_pit_trgr"
+   ]
+  },
+  {
+   "name": "pit_limiter_on",
+   "spline": "pit_1",
+   "start": "0.2772",
+   "end": "0.7889",
+   "types": [
+    "pit_lim_on"
+   ]
+  },
+  {
+   "name": "drl_pit",
+   "spline": "pit_1",
+   "start": "0",
+   "end": "1",
+   "types": [
+    "drl"
+   ]
+  },
+  {
+   "name": "pitlane_entry_zone",
+   "spline": "pit_1",
+   "start": "0.24365051",
+   "end": "0.2772",
+   "types": [
+    "pit_lane_entry_zone"
+   ]
+  },
+  {
+   "name": "pitlane_exit_zone",
+   "spline": "pit_1",
+   "start": "0.7889",
+   "end": "0.8760687",
+   "types": []
+  },
+  {
+   "name": "pitlane_visibility",
+   "spline": "pit_1",
+   "start": "0.24365051",
+   "end": "0.8760687",
+   "types": [
+    "show_pitstop_zone"
+   ]
+  },
+  {
+   "name": "pitlane_entry_osd",
+   "spline": "pit_1",
+   "start": "0.24365051",
+   "end": "0.2772",
+   "types": [
+    "pit_ent_osd"
+   ]
+  },
+  {
+   "name": "pit_safety_car_exemption",
+   "spline": "pit_1",
+   "start": "0.24365051",
+   "end": "0.27723467",
+   "types": [
+    "pit_sc_exempt"
+   ]
+  },
+  {
+   "name": "pit_inside_pitlane",
+   "spline": "pit_1",
+   "start": "0.24365051",
+   "end": "0.8760687",
+   "types": [
+    "inside_pit"
+   ]
+  }
+ ]
+}
