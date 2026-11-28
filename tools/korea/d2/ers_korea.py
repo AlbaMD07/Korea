@@ -1,7 +1,7 @@
 """ERS on Korea's rebuilt lap (KMT ersaudit's model, McLaren 2026 profile), as KMT portimao/por_ers.py (Article 12:
 copied and adapted). The settings grid aims at net ~0 MJ a lap and ~1.27 MJ deployed per km (the stock median). The
 qualifying cap is what the lap harvests (the net-zero rule's cap). The race cap is the user's rule, 1.42 MJ/km x
-5.125 km = 7.28 MJ (the margin over net zero; KMT community lesson 7). The hot-lap keys follow EA's own pattern
+5.615 km = 7.97 MJ (the margin over net zero; KMT community lesson 7). The hot-lap keys follow EA's own pattern
 (= race deploy and derate). The overtake points come from race_build. Writes ers.json.
     python ers_korea.py <package erp>"""
 import itertools, json, sys
@@ -12,14 +12,14 @@ from d2common import W
 from egoformats.erp import Erp
 from egoformats import bxml
 from kuwaitpkg import aigen as A, ersaudit as E
-RACE_CAP_MJ = round(1.42 * 5.125, 2)
+RACE_CAP_MJ = round(1.42 * 5.615, 2)          # Korea: 7.97 MJ
 e = Erp.read(sys.argv[1])
 sp = A.load_spline(bxml.parse(next(r for r in e.resources if r.type == "AISplineData").fragments[0].data()))
 m = Erp(); m.resources = [r for r in e.resources if "/f1_2026_vehicle_package/mclaren/" in r.name]
 v = E.profile(m, sp.main.L); ds = sp.main.L / len(v)
 base = E.settings("zandvoort")
 K = ("net_mj", "cap_use", "deploy_mj_per_km", "harvest_uncapped_mj")
-author = dict(base, MediumDeployFactor=0.7, MediumDerateFactor=0.1, HarvestLimitMGUK=8.0e6)
+author = dict(base, MediumDeployFactor=0.7, MediumDerateFactor=0.1, HarvestLimitMGUK=9.0e6)   # Pajko 1.0.0
 ra = {k: round(float(x), 3) for k, x in E.lap(v, ds, author).items() if k in K}
 print("Pajko's settings on the rebuilt lap", ra)
 rows = []

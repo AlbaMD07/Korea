@@ -1,0 +1,20 @@
+# Korea International Circuit, 18 turns (anticlockwise). apex_s: centreline metres from the AI route gate 0 (work/gamedata, from centerline_from_ai.py). Found as the curvature peaks of the centreline (radius < 350 m, 2 m steps, +-30 m window): 22 peaks; T8's two apexes (3354, 3396 m) are one long left, and 5158-5372 m are shallow sweeps (R ~220 m) into the main straight, labelled T18. Directions from the curvature sign. Numbering follows the circuit's order; confirm against the official map before a per-turn cue fix.
+label,apex_s,dir,note
+T1,476,L,end of the main straight (R 24 m)
+T2,586,L,
+T3,1776,R,hairpin at the end of the 1.2 km back straight (R 25 m)
+T4,2498,L,
+T5,2656,R,
+T6,2758,L,
+T7,3164,R,
+T8,3354,L,one long left (3354 and 3396 m)
+T9,3618,L,
+T10,3806,R,(R 29 m)
+T11,4140,L,
+T12,4224,L,
+T13,4324,R,
+T14,4554,L,
+T15,4792,R,
+T16,4940,L,
+T17,5054,L,
+T18,5222,R,shallow sweeps 5158-5372 m into the main straight

@@ -205,12 +205,13 @@ def corners(res):
     return out, L
 
 
-# ---- Korea: Pajko's pit-limiter brake line is id 16 (max_speed 27.78 m/s, no curvature gate), not EA's 910. KMT's
+# ---- Korea: Pajko's pit-limiter brake line is id 18 (max_speed 16.67 m/s = 60 km/h, no curvature gate, pit 340 m;
+# found by its settings, Delhi lesson 17; Delhi's was 16), not EA's 910. KMT's
 # pitpace puts 910 on the last pit gate before the limiter starts and the pit-entry corner from the gate before it to the
-# limiter's end; here the same rule moves line 16 and its corner (16). Pajko's other pit lines (14, 15, 17: the entry
+# limiter's end; here the same rule moves line 18 and its corner (18). Pajko's other pit lines (16, 17, 19: the entry
 # curve and the exit) stay as they are. Its settings brake to EA's 910 speed, 22.222 m/s (80 km/h, the pit limit the
 # conditions set: EA's majority, 23 of 31 rows).
-PIT_LINE = "16"
+PIT_LINE = "18"
 PIT_SPEED = "22.222"
 
 

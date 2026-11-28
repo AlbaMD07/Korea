@@ -65,8 +65,11 @@ def seg_hit(P, d, poly):
 
 # 1) gate frame, raw asphalt -> asphalt-centred points
 z0 = np.interp
-el = np.array([extent(XY[i], NG[i], Zg[i], 1, 30) for i in range(len(cl))])
-er = np.array([extent(XY[i], NG[i], Zg[i], -1, 30) for i in range(len(cl))])
+# Korea (lesson 6): at road junctions (2,731-2,742 m) the asphalt runs on past the white line, up to 29 m; centring on
+# it moved the centre off the road and the edges measured 0 m. Bound each side by the white line + 0.15 m here too,
+# as step 3 does.
+el = np.array([min(extent(XY[i], NG[i], Zg[i], 1, 30), WL[i] + 0.15) for i in range(len(cl))])
+er = np.array([min(extent(XY[i], NG[i], Zg[i], -1, 30), WR[i] + 0.15) for i in range(len(cl))])
 mid = XY + NG * ((el - er) / 2)[:, None]
 # 2) resample every 2.5 m, smooth lightly, new normals
 seg = np.linalg.norm(np.diff(np.r_[mid, mid[:1]], axis=0), axis=1); sm = np.r_[0, np.cumsum(seg)]
