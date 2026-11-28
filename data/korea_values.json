@@ -1,49 +1,161 @@
 {
  "what": "Korea's own database values in place of the ones its new code inherits from Zandvoort (KMT H98, Dubai 104/125/132, Delhi's own-values method). Stock rows from own_values.py on the user's database (Buddh-F1 data/audit_1.0.2/own_values_zandvoort.json, the same copy slot). Every value carries its source; every field is checked against Zandvoort's rows (tools/korea/audit/opcheck_zandvoort.py). Applied in K1 as manifest track_overrides / overrides and Swofty db.set.",
  "measured_from_the_package": {
-  "direction": {"value": "lng_direction_ccw", "was": "lng_direction_cw", "why": "the AI centreline encloses its area anticlockwise (signed area +662,530 m2, x east, y north); Yeongam runs anticlockwise. Zandvoort's cw was wrong"},
-  "PoleOnRight": {"value": "True", "was": "False", "why": "sides.py: GridSlot1 -0.58 m, GridSlot2 -7.34 m across the main spline (+ = the driver's right: heading east, +z is south): pole is right of P2"},
-  "pitMirrored": {"value": "False", "was": "False", "why": "sides.py: pit boxes median +15.6 m, on the driver's right, as Bahrain's (pitMirrored False). Kept"},
-  "length_metres": {"value": "5615", "was": "4428 (Pajko)", "why": "the official length (FIA, 5.615 km), as EA's rows carry official lengths (Suzuka 5807); the AI gate centreline measures 5,529 m (it cuts the corners). Pajko's 4,428 matched nothing on this track"},
-  "numberOfCorners": {"value": "18", "was": "15 (Pajko)", "why": "the official 18 turns"}
+  "direction": {
+   "value": "lng_direction_ccw",
+   "was": "lng_direction_cw",
+   "why": "the AI centreline encloses its area anticlockwise (signed area +662,530 m2, x east, y north); Yeongam runs anticlockwise. Zandvoort's cw was wrong"
+  },
+  "PoleOnRight": {
+   "value": "True",
+   "was": "False",
+   "why": "sides.py: GridSlot1 -0.58 m, GridSlot2 -7.34 m across the main spline (+ = the driver's right: heading east, +z is south): pole is right of P2"
+  },
+  "pitMirrored": {
+   "value": "False",
+   "was": "False",
+   "why": "sides.py: pit boxes median +15.6 m, on the driver's right, as Bahrain's (pitMirrored False). Kept"
+  },
+  "length_metres": {
+   "value": "5615",
+   "was": "4428 (Pajko)",
+   "why": "the official length (FIA, 5.615 km), as EA's rows carry official lengths (Suzuka 5807); the AI gate centreline measures 5,529 m (it cuts the corners). Pajko's 4,428 matched nothing on this track"
+  },
+  "numberOfCorners": {
+   "value": "18",
+   "was": "15 (Pajko)",
+   "why": "the official 18 turns"
+  }
  },
  "track": {
-  "latitude": {"value": "34.7333", "why": "Korea International Circuit, Yeongam (34 deg 44' N); the sun's path"},
-  "longitude": {"value": "126.4167", "why": "126 deg 25' E"},
-  "continent": {"value": "AsiaAndOceania", "why": "EA's value for its Asian tracks (Suzuka, Shanghai)"},
-  "Weather_0.clear": {"value": "0.25", "why": "Suzuka's row: EA's closest track in latitude (34.85 deg N against 34.73) and climate (the East Asian coast)"},
-  "Weather_0.cloudy": {"value": "0.4", "why": "Suzuka's"},
-  "Weather_0.overcast": {"value": "0.24", "why": "Suzuka's"},
-  "Weather_0.light_rain": {"value": "0.07", "why": "Suzuka's (the 2010 Korean GP was wet)"},
-  "Weather_0.heavy_rain": {"value": "0.04", "why": "Suzuka's"},
-  "Weather_0.states": {"value": "3", "why": "Suzuka's"},
-  "Weather_0.temperature_min": {"value": "13", "why": "Mokpo climate normals for early October, about 13 C at night; approximate, from memory of the KMA normals, to confirm"},
-  "Weather_0.temperature_max": {"value": "23", "why": "about 23 C by day (as above)"},
-  "Daylight_0.start": {"value": "06,25", "why": "Suzuka's (EA's closest latitude; EA's daylight fields are not plain sunrise / sunset, so EA's own row)"},
-  "Daylight_0.end": {"value": "16,45", "why": "Suzuka's"},
-  "TrackCrowds_0.coloursToUse": {"value": "3", "why": "the Korean flag's colours (Dubai lesson 69: national colours; EA has no Korean track)"},
-  "TrackCrowds_0.crowdColour1": {"value": "-3330502", "why": "Taegukgi red #CD2E3A, full strength (never desaturate)"},
-  "TrackCrowds_0.crowdColour2": {"value": "-2105377", "why": "white: EA's own crowd white (0xFFDFDFDF)"},
-  "TrackCrowds_0.crowdColour3": {"value": "-16758880", "why": "Taegukgi blue #0047A0"},
-  "TrackCrowds_0.crowdColourBias": {"value": "0.5", "why": "EA's middle value (0.25-0.8; Shanghai 0.5)"},
-  "downForceLevel": {"value": "medium", "why": "Shanghai's row: EA's closest layout type (a 1.2 km back straight into a hairpin, a slow technical last sector; both Tilke). To confirm with similar.py on the AI's pace profile in K2 (needs EA's AI library), and by the user's setup knowledge (Delhi lesson 19)"},
-  "performance_type": {"value": "Balanced", "why": "Shanghai's (as above)"},
-  "tyre_wear": {"value": "Low", "why": "Shanghai's and Zandvoort's (as above; unchanged)"},
-  "lb_min_time": {"value": "90.719", "was": "66.102 (Zandvoort's)", "why": "0.933 x the F1 2026 slider at difficulty 100 (97.2335 s, Pajko's; Aragon lesson 25: EA's median ratio). Correctness only, not a pace lever (Dubai 116-122); re-derived with the slider in K2"}
+  "latitude": {
+   "value": "34.7333",
+   "why": "Korea International Circuit, Yeongam (34 deg 44' N); the sun's path"
+  },
+  "longitude": {
+   "value": "126.4167",
+   "why": "126 deg 25' E"
+  },
+  "continent": {
+   "value": "AsiaAndOceania",
+   "why": "EA's value for its Asian tracks (Suzuka, Shanghai)"
+  },
+  "Weather_0.clear": {
+   "value": "0.25",
+   "why": "Suzuka's row: EA's closest track in latitude (34.85 deg N against 34.73) and climate (the East Asian coast)"
+  },
+  "Weather_0.cloudy": {
+   "value": "0.4",
+   "why": "Suzuka's"
+  },
+  "Weather_0.overcast": {
+   "value": "0.24",
+   "why": "Suzuka's"
+  },
+  "Weather_0.light_rain": {
+   "value": "0.07",
+   "why": "Suzuka's (the 2010 Korean GP was wet)"
+  },
+  "Weather_0.heavy_rain": {
+   "value": "0.04",
+   "why": "Suzuka's"
+  },
+  "Weather_0.states": {
+   "value": "3",
+   "why": "Suzuka's"
+  },
+  "Weather_0.temperature_min": {
+   "value": "13",
+   "why": "Mokpo climate normals for early October, about 13 C at night; approximate, from memory of the KMA normals, to confirm"
+  },
+  "Weather_0.temperature_max": {
+   "value": "23",
+   "why": "about 23 C by day (as above)"
+  },
+  "Daylight_0.start": {
+   "value": "06,25",
+   "why": "Suzuka's (EA's closest latitude; EA's daylight fields are not plain sunrise / sunset, so EA's own row)"
+  },
+  "Daylight_0.end": {
+   "value": "16,45",
+   "why": "Suzuka's"
+  },
+  "TrackCrowds_0.coloursToUse": {
+   "value": "3",
+   "why": "the Korean flag's colours (Dubai lesson 69: national colours; EA has no Korean track)"
+  },
+  "TrackCrowds_0.crowdColour1": {
+   "value": "-3330502",
+   "why": "Taegukgi red #CD2E3A, full strength (never desaturate)"
+  },
+  "TrackCrowds_0.crowdColour2": {
+   "value": "-2105377",
+   "why": "white: EA's own crowd white (0xFFDFDFDF)"
+  },
+  "TrackCrowds_0.crowdColour3": {
+   "value": "-16758880",
+   "why": "Taegukgi blue #0047A0"
+  },
+  "TrackCrowds_0.crowdColourBias": {
+   "value": "0.5",
+   "why": "EA's middle value (0.25-0.8; Shanghai 0.5)"
+  },
+  "downForceLevel": {
+   "value": "high",
+   "was": "medium (K1, Shanghai's)",
+   "why": "Texas's row (COTA): similar.py's nearest stock track on K2's AI pace profile (Texas 1.60, Singapore 2.11, Shanghai 2.46). K1 had Shanghai's by layout type, a guess; the measurement replaces it (Delhi lesson 19: the user's own setup knowledge wins over both)"
+  },
+  "performance_type": {
+   "value": "HighDownforce",
+   "was": "Balanced (K1)",
+   "why": "Texas's row (COTA): similar.py's nearest stock track on K2's AI pace profile (Texas 1.60, Singapore 2.11, Shanghai 2.46). K1 had Shanghai's by layout type, a guess; the measurement replaces it (Delhi lesson 19: the user's own setup knowledge wins over both)"
+  },
+  "tyre_wear": {
+   "value": "Medium",
+   "was": "Low (K1)",
+   "why": "Texas's row (COTA): similar.py's nearest stock track on K2's AI pace profile (Texas 1.60, Singapore 2.11, Shanghai 2.46). K1 had Shanghai's by layout type, a guess; the measurement replaces it (Delhi lesson 19: the user's own setup knowledge wins over both)"
+  },
+  "lb_min_time": {
+   "value": "90.719",
+   "was": "66.102 (Zandvoort's)",
+   "why": "0.933 x the F1 2026 slider at difficulty 100 (97.2335 s, Pajko's; Aragon lesson 25: EA's median ratio). Correctness only, not a pace lever (Dubai 116-122); re-derived with the slider in K2"
+  }
  },
  "track_data": {
   "f1_2026": {
-   "TrackAuthenticWeekendData_0.weekend_format": {"value": "default", "was": "sprint", "why": "Zandvoort's 2026 calendar has a sprint; the Korean GP never did"},
-   "TrackGeneralData_0.weekend_month": {"value": "10", "why": "the Korean GP's season: 24 Oct 2010, 16 Oct 2011, 14 Oct 2012, 6 Oct 2013"},
-   "TrackGeneralData_0.weekend_day": {"value": "4", "why": "Sunday 4 Oct 2026, as 2013's first weekend of October; no 2026 race that day (Singapore 11 Oct, Austin 25 Oct)"}
+   "TrackAuthenticWeekendData_0.weekend_format": {
+    "value": "default",
+    "was": "sprint",
+    "why": "Zandvoort's 2026 calendar has a sprint; the Korean GP never did"
+   },
+   "TrackGeneralData_0.weekend_month": {
+    "value": "10",
+    "why": "the Korean GP's season: 24 Oct 2010, 16 Oct 2011, 14 Oct 2012, 6 Oct 2013"
+   },
+   "TrackGeneralData_0.weekend_day": {
+    "value": "4",
+    "why": "Sunday 4 Oct 2026, as 2013's first weekend of October; no 2026 race that day (Singapore 11 Oct, Austin 25 Oct)"
+   }
   },
   "sprint_f1_2026": {
-   "TrackGeneralData_0.weekend_month": {"value": "10", "why": "as f1_2026"},
-   "TrackGeneralData_0.weekend_day": {"value": "4", "why": "as f1_2026"}
+   "TrackGeneralData_0.weekend_month": {
+    "value": "10",
+    "why": "as f1_2026"
+   },
+   "TrackGeneralData_0.weekend_day": {
+    "value": "4",
+    "why": "as f1_2026"
+   }
   },
   "f1": {
-   "TrackGeneralData_0.weekend_month": {"value": "10", "why": "the 2024 row's date, as above"},
-   "TrackGeneralData_0.weekend_day": {"value": "6", "why": "Sunday 6 Oct 2024 (the 2013 race's date)"}
+   "TrackGeneralData_0.weekend_month": {
+    "value": "10",
+    "why": "the 2024 row's date, as above"
+   },
+   "TrackGeneralData_0.weekend_day": {
+    "value": "6",
+    "why": "Sunday 6 Oct 2024 (the 2013 race's date)"
+   }
   }
  },
  "kept_with_reason": {
@@ -61,9 +173,19 @@
   "f1cg_* difficulty tables": "Swofty's classic packages: re-derived with the slider in K2"
  },
  "names": {
-  "title": "Korea", "country": "South Korea", "circuit": "Korea International Circuit", "city": "Yeongam",
-  "gp": "Korean Grand Prix", "gp_short": "Korea", "tla": "KOR",
-  "stat_difficulty": "Medium", "aero_bias": "Medium", "stat_laps": "55", "stat_corners": "18",
-  "stat_length": "5.615 km / 3.489 miles", "stat_record": "1:39.605", "stat_record_holder": "Sebastian Vettel (2011)"
+  "title": "Korea",
+  "country": "South Korea",
+  "circuit": "Korea International Circuit",
+  "city": "Yeongam",
+  "gp": "Korean Grand Prix",
+  "gp_short": "Korea",
+  "tla": "KOR",
+  "stat_difficulty": "Medium",
+  "aero_bias": "High",
+  "stat_laps": "55",
+  "stat_corners": "18",
+  "stat_length": "5.615 km / 3.489 miles",
+  "stat_record": "1:39.605",
+  "stat_record_holder": "Sebastian Vettel (2011)"
  }
 }
