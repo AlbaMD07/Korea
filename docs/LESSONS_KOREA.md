@@ -1,0 +1,11 @@
+# Lessons: Korea
+
+`| n | what happened, with numbers | the rule, with the tool that enforces it |`
+
+| # | What happened | Rule |
+|---|---|---|
+| 1 | Pajko's Korea has 1,115 collision cells; the 91 past 1,024 are on the track itself (0 m from the centreline). Delhi, his previous track, had 636, so his tracks were never checked for this. KMT's packer at its own settings gave 1,056–1,133: his cells are vertex-bound (up to 1,020 vertices). Letting a leaf list up to 72 triangles (his own collision already has 744 leaves over EA's 57, up to 82) gave 829, with the same 173,117 triangles and surfaces. | Lint `collision.cells` on every received track, not only our own. Re-cell with the same triangles (`recell.py`: same triangles and surfaces, cells ≤ 1,000, depth no deeper) before touching geometry. Choose a packer setting inside what the track's own file already makes the game read. |
+| 2 | K1's first build failed lint `integrity` on the collision: replacing a fragment's data (`set_data`) left the archive's MD5 of the resource stale. | After changing any resource's data, `update_hash()` it. Lint before every zip: it caught this. |
+| 3 | Pajko's manifest said 4,428 m and 15 corners. The AI route is 5,529 m, the official lap 5,615 m with 18 turns. The ERS cap, menu stats and fuel are all scaled from these. | Measure the length from the package (`centerline_from_ai.py`) and set the official figures; never carry an author's figures without checking them against the track. |
+| 4 | A checker that applied a dataset-less manifest override to every dataset reported 150 misses on Pajko's names. They exist only in `f1`, `f2`, `classic` and `f1_2026`, and the activation applies them where the row has the field. | Test a new gate on the known-good case first (the source as shipped; Dubai 133). `opcheck_zandvoort.py` counts a dataset-less override as resolving where its field exists. |
+| 5 | Without the user's database, the op check could still run: a new code's rows are clones of its copy slot's, and Delhi's `own_values_zandvoort.json` (from the user's database) lists every field Zandvoort's rows carry, per dataset. 619 values: 0 misses. | Keep EA's figures committed as data (Delhi 3); a new code's op check runs against its copy slot's field list (`data/zandvoort_fields.json`). |

@@ -1,0 +1,9 @@
+third_party_private/
+work/
+*.zip
+*.erp
+*.mipmaps
+__pycache__/
+.venv/
+*.part[0-9]*
+builds/*/out/

@@ -1,0 +1,8 @@
+{
+ "what": "Korea's AI pace reference (Dubai's pace_gate.py, lesson 47)",
+ "mclaren_2026_top_lap_s": 84.45,
+ "mclaren_2026_median_lap_s": 96.13,
+ "tolerance_pct": 0.3,
+ "set_from": "Pajko 1.0.0 as received (data/source.json), 28 Nov 2026",
+ "reason": "K1 does not touch the AI: its records must equal 1.0.0's. The AI rebuild (K2) replaces this reference with its own, with the reason."
+}

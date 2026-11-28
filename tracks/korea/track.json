@@ -1,0 +1,72 @@
+{
+ "code": "korea",
+ "name": "Korea International Circuit",
+ "short_name": "Korea",
+ "donor": {
+  "code": "losail"
+ },
+ "menu": {
+  "nationality": "south_korea",
+  "nationality_key": "lng_nationality_south_korean",
+  "strings": {
+   "title": "Korea",
+   "country_name": "South Korea",
+   "circuit": "Korea International Circuit",
+   "city_name": "Yeongam",
+   "city_name_short": "Yeongam",
+   "gp_long_name": "Korean Grand Prix",
+   "gp_long_name_multiline": "Korean Grand Prix",
+   "gp_long_name_multiline_previous": "Korean Grand Prix",
+   "gp_short_name": "Korea",
+   "acronym_name": "KOR"
+  },
+  "stats": {
+   "num_laps": "55",
+   "corners": "18",
+   "circuit_length": "5.615 km",
+   "lap_record": "1:39.605",
+   "lap_record_holder": "Sebastian Vettel (2011)"
+  }
+ },
+ "colours": {
+  "_note": "Kerbs and edge band from Fenryr's own render (ui/gp/bgr00.jpg; the user, 7 Nov: match the render; never desaturate). Red/yellow 1 m blocks (the Aragonese colours); pit lane stays asphalt (pit_lane unused).",
+  "kerb_red": [
+   230,
+   95,
+   85
+  ],
+  "kerb_yellow": [
+   240,
+   200,
+   40
+  ],
+  "kerb_green": [
+   40,
+   200,
+   150
+  ],
+  "kerb_white": [
+   226,
+   222,
+   220
+  ],
+  "kerb_blocks": [
+   "kerb_red",
+   "kerb_yellow",
+   "kerb_red",
+   "kerb_yellow"
+  ],
+  "edge_band": [
+   40,
+   200,
+   150
+  ],
+  "pit_lane": [
+   190,
+   192,
+   188
+  ]
+ },
+ "objects": {},
+ "_note": "Audit config for Pajko Korea 1.0.0 (code korea, donor names losail), read by KMT's tools through TRACK_JSON. Colours are placeholders carried from Delhi's config until measured on Korea."
+}

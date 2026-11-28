@@ -1,0 +1,16 @@
+{
+ "name": "Korea (Korea International Circuit, Yeongam)",
+ "author": "Pajko",
+ "version": "1.0.0",
+ "format": "Swofty addon (swofty.json, assets/track.json: 362 ops) wrapping an EGO package (manifest.json, korea.erp, mipmaps/, ui/)",
+ "description_by_author": "Korea International Circuit (Yeongam, South Korea), converted from older F1 games for F1 25.",
+ "track_code": "korea",
+ "copy_from_track": "zandvoort",
+ "file": "korea.zip",
+ "source_url": "Google Drive, shared by the user 28 Nov 2026",
+ "bytes": 972210613,
+ "sha256": "49f23be4e79e3ba75a6a94b308494bbd9858b269a761a4488b406229b5d0ffb9",
+ "korea_erp_sha256": "293ade2ca26199ae2fad3f2b12938b0233485f76a1984ddbfb20be288d1ea7c2",
+ "received": "2026-11-28",
+ "kept_at": "third_party_private/dl/korea.zip (git-ignored); unpacked in third_party_private/src"
+}

@@ -1,0 +1,35 @@
+{
+ "total_mb": 978.9,
+ "size_mb": {
+  "GfxBufferRes": 276.3,
+  "GfxSurfaceRes": 239.2,
+  "VPTimes": 203.7,
+  "AIBraking": 54.0,
+  "PVSVisRes": 47.6,
+  "IBLSH": 46.6,
+  "AIAcceleration": 29.6,
+  "GfxNeFxResource": 16.5,
+  "AIBrakeSettings": 15.3,
+  "TRN~": 8.2,
+  "WOInstances": 7.8,
+  "AIVPChar": 7.5
+ },
+ "instances": 21710,
+ "duplicate_mb": 31.6,
+ "foreign": 211,
+ "foreign_unreferenced": [
+  "tracks/losail/terrain/materials/los_biome_desert_a_02_inst.material",
+  "tracks/losail/terrain/materials/los_biome_desert_a_03_inst.material",
+  "tracks/losail/terrain/materials/los_turf_a_01.material",
+  "tracks/losail/terrain/materials/los_water_a_02_inst.material",
+  "tracks/losail/terrain/materials/los_water_a_03_inst.material",
+  "tracks/losail/ai/losail_ai_track.trackspacespline?context=quadtree",
+  "tracks/losail/wep/losail_f1.header.pvsbin",
+  "tracks/losail/wep/losail_f1.volumedata.pvsbin"
+ ],
+ "leftovers": [],
+ "leftovers_referenced": [],
+ "fails": [
+  "foreign.dead 8"
+ ]
+}

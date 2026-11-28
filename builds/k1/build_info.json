@@ -1,0 +1,44 @@
+{
+ "version": "1.1.0",
+ "code": "korea",
+ "added": [
+  "classic (like f1_myteam)",
+  "f1_previous_story (like f1_story)",
+  "f1_previous_myteam (like f1_myteam)",
+  "f2_previous (like f2)"
+ ],
+ "worlds": [
+  "korea_classic.wep",
+  "korea_common.wep",
+  "korea_f1.wep",
+  "korea_f1_26.wep",
+  "korea_f1_26_myteam.wep",
+  "korea_f1_myteam.wep",
+  "korea_f1_previous_myteam.wep",
+  "korea_f1_previous_story.wep",
+  "korea_f1_story.wep",
+  "korea_f2.wep",
+  "korea_f2_26.wep",
+  "korea_f2_previous.wep"
+ ],
+ "resources": 8527,
+ "ers_race_cap_mj": 7.97,
+ "recell": {
+  "cells_before": 1115,
+  "cells_after": 829,
+  "triangles": 173117,
+  "zero_area_dropped": 0,
+  "same_triangles_and_surfaces": true,
+  "max_leaf": 175,
+  "depth_before": 7,
+  "depth_after": 7,
+  "packer": {
+   "dense_splits": 175,
+   "leaves_over_57": 27
+  }
+ },
+ "changed_resources": [
+  "eaid://environment_package/tracks/losail/terrain/idf/losail_terrain.idf?context=physics_terrain"
+ ],
+ "unchanged_resources": 8518
+}

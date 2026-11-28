@@ -1,0 +1,14 @@
+{
+ "cells_before": 1115,
+ "cells_after": 829,
+ "triangles": 173117,
+ "zero_area_dropped": 0,
+ "same_triangles_and_surfaces": true,
+ "max_leaf": 175,
+ "depth_before": 7,
+ "depth_after": 7,
+ "packer": {
+  "dense_splits": 175,
+  "leaves_over_57": 27
+ }
+}

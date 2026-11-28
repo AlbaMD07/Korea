@@ -1,0 +1,1235 @@
+{
+ "route_m": 5511.350138108211,
+ "braking": [
+  {
+   "brake_m": 295,
+   "apex_m": 405,
+   "entry_kph": 286,
+   "min_kph": 100
+  },
+  {
+   "brake_m": 1510,
+   "apex_m": 1695,
+   "entry_kph": 288,
+   "min_kph": 81
+  },
+  {
+   "brake_m": 2321,
+   "apex_m": 2431,
+   "entry_kph": 273,
+   "min_kph": 90
+  },
+  {
+   "brake_m": 2516,
+   "apex_m": 2571,
+   "entry_kph": 159,
+   "min_kph": 96
+  },
+  {
+   "brake_m": 2621,
+   "apex_m": 2656,
+   "entry_kph": 138,
+   "min_kph": 103
+  },
+  {
+   "brake_m": 3406,
+   "apex_m": 3531,
+   "entry_kph": 279,
+   "min_kph": 231
+  },
+  {
+   "brake_m": 3621,
+   "apex_m": 3706,
+   "entry_kph": 243,
+   "min_kph": 98
+  },
+  {
+   "brake_m": 3986,
+   "apex_m": 4036,
+   "entry_kph": 235,
+   "min_kph": 193
+  },
+  {
+   "brake_m": 4186,
+   "apex_m": 4216,
+   "entry_kph": 190,
+   "min_kph": 159
+  },
+  {
+   "brake_m": 4396,
+   "apex_m": 4441,
+   "entry_kph": 224,
+   "min_kph": 196
+  },
+  {
+   "brake_m": 4606,
+   "apex_m": 4676,
+   "entry_kph": 238,
+   "min_kph": 148
+  },
+  {
+   "brake_m": 4756,
+   "apex_m": 4821,
+   "entry_kph": 186,
+   "min_kph": 118
+  }
+ ],
+ "zones": {
+  "maintrack | aud_env_zone": [
+   {
+    "name": "trackmarkup_audio_01",
+    "start_m": 550,
+    "end_m": 1459,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_02",
+    "start_m": 1459,
+    "end_m": 3057,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_03",
+    "start_m": 3057,
+    "end_m": 3609,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_04",
+    "start_m": 3609,
+    "end_m": 4160,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_05",
+    "start_m": 4160,
+    "end_m": 4821,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_08",
+    "start_m": 4821,
+    "end_m": 81,
+    "crosses_line": true
+   }
+  ],
+  "pit_1 | aud_env_zone": [
+   {
+    "name": "trackmarkup_audio_pit_entrance",
+    "start_m": 1378,
+    "end_m": 2298,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_pit_main",
+    "start_m": 2298,
+    "end_m": 3849,
+    "crosses_line": false
+   },
+   {
+    "name": "trackmarkup_audio_pit_exit",
+    "start_m": 3849,
+    "end_m": 4299,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | aud_env_zone,pit_aud_ext_trgr": [
+   {
+    "name": "trackmarkup_audio_main_straight_02",
+    "start_m": 4821,
+    "end_m": 550,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | audio_passby": [
+   {
+    "name": "true_passby_corner_01",
+    "start_m": 453,
+    "end_m": 744,
+    "crosses_line": false
+   },
+   {
+    "name": "true_passby_corner_02",
+    "start_m": 1473,
+    "end_m": 1643,
+    "crosses_line": false
+   },
+   {
+    "name": "true_passby_corner_03",
+    "start_m": 1951,
+    "end_m": 2134,
+    "crosses_line": false
+   },
+   {
+    "name": "true_passby_corner_04",
+    "start_m": 2351,
+    "end_m": 2530,
+    "crosses_line": false
+   },
+   {
+    "name": "true_passby_corner_05",
+    "start_m": 2937,
+    "end_m": 3098,
+    "crosses_line": false
+   },
+   {
+    "name": "true_passby_corner_06",
+    "start_m": 4765,
+    "end_m": 4962,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | audio_left_woosh": [
+   {
+    "name": "audio_whoosh_left_03",
+    "start_m": 861,
+    "end_m": 1153,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_left_04",
+    "start_m": 2069,
+    "end_m": 2399,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_left_05",
+    "start_m": 3099,
+    "end_m": 3640,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_left_06",
+    "start_m": 4456,
+    "end_m": 4646,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_left_02",
+    "start_m": 5215,
+    "end_m": 5308,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_left_01",
+    "start_m": 5308,
+    "end_m": 542,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | audio_right_woosh": [
+   {
+    "name": "audio_whoosh_right_02",
+    "start_m": 441,
+    "end_m": 748,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_03",
+    "start_m": 1214,
+    "end_m": 1925,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_05",
+    "start_m": 2145,
+    "end_m": 2439,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_06",
+    "start_m": 3701,
+    "end_m": 4316,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_07",
+    "start_m": 4755,
+    "end_m": 5308,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_04",
+    "start_m": 5151,
+    "end_m": 5308,
+    "crosses_line": false
+   },
+   {
+    "name": "audio_whoosh_right_01",
+    "start_m": 5308,
+    "end_m": 441,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | visually_impaired_turn_assist": [
+   {
+    "name": "corner_assist_01",
+    "start_m": 395,
+    "end_m": 510,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_02",
+    "start_m": 510,
+    "end_m": 599,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_03",
+    "start_m": 599,
+    "end_m": 727,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_04",
+    "start_m": 727,
+    "end_m": 851,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_05",
+    "start_m": 851,
+    "end_m": 931,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_06",
+    "start_m": 931,
+    "end_m": 1024,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_07",
+    "start_m": 1024,
+    "end_m": 1105,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_08",
+    "start_m": 1105,
+    "end_m": 1149,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_09",
+    "start_m": 1149,
+    "end_m": 1266,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_10",
+    "start_m": 1266,
+    "end_m": 1280,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_11",
+    "start_m": 1426,
+    "end_m": 1506,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_12",
+    "start_m": 1506,
+    "end_m": 1572,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_13",
+    "start_m": 1572,
+    "end_m": 1636,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_14",
+    "start_m": 1636,
+    "end_m": 1680,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_15",
+    "start_m": 1680,
+    "end_m": 1750,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_16",
+    "start_m": 1750,
+    "end_m": 1824,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_17",
+    "start_m": 1824,
+    "end_m": 1830,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_18",
+    "start_m": 1919,
+    "end_m": 1992,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_19",
+    "start_m": 1992,
+    "end_m": 2057,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_20",
+    "start_m": 2057,
+    "end_m": 2151,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_21",
+    "start_m": 2151,
+    "end_m": 2167,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_22",
+    "start_m": 2285,
+    "end_m": 2364,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_23",
+    "start_m": 2364,
+    "end_m": 2490,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_24",
+    "start_m": 2490,
+    "end_m": 2598,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_25",
+    "start_m": 2598,
+    "end_m": 2611,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_26",
+    "start_m": 2672,
+    "end_m": 2751,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_27",
+    "start_m": 2751,
+    "end_m": 2809,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_28",
+    "start_m": 2809,
+    "end_m": 2875,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_29",
+    "start_m": 2875,
+    "end_m": 2967,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_30",
+    "start_m": 2967,
+    "end_m": 3042,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_31",
+    "start_m": 3042,
+    "end_m": 3116,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_32",
+    "start_m": 3116,
+    "end_m": 3169,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_33",
+    "start_m": 3169,
+    "end_m": 3335,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_34",
+    "start_m": 3335,
+    "end_m": 3420,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_35",
+    "start_m": 3420,
+    "end_m": 3443,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_36",
+    "start_m": 3520,
+    "end_m": 3603,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_37",
+    "start_m": 3603,
+    "end_m": 3668,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_38",
+    "start_m": 3668,
+    "end_m": 3742,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_39",
+    "start_m": 3742,
+    "end_m": 3813,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_40",
+    "start_m": 3813,
+    "end_m": 3860,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_41",
+    "start_m": 3860,
+    "end_m": 3918,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_42",
+    "start_m": 3918,
+    "end_m": 4015,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_43",
+    "start_m": 4015,
+    "end_m": 4083,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_44",
+    "start_m": 4083,
+    "end_m": 4167,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_45",
+    "start_m": 4167,
+    "end_m": 4177,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_46",
+    "start_m": 4292,
+    "end_m": 4352,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_47",
+    "start_m": 4352,
+    "end_m": 4408,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_48",
+    "start_m": 4408,
+    "end_m": 4517,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_49",
+    "start_m": 4517,
+    "end_m": 4531,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_50",
+    "start_m": 4719,
+    "end_m": 4803,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_51",
+    "start_m": 4803,
+    "end_m": 4888,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_52",
+    "start_m": 4888,
+    "end_m": 4993,
+    "crosses_line": false
+   },
+   {
+    "name": "corner_assist_53",
+    "start_m": 4993,
+    "end_m": 5004,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | planar_reflection_overrides,screen_area_culling": [
+   {
+    "name": "route_overrides_01",
+    "start_m": 0,
+    "end_m": 5511,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | safety_car_main": [
+   {
+    "name": "safety_car_main",
+    "start_m": 0,
+    "end_m": 576,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | safety_car_pit": [
+   {
+    "name": "safety_car_pit",
+    "start_m": 4471,
+    "end_m": 5229,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | safety_car_player_control_countdown": [
+   {
+    "name": "safety_car_player_control_countdown",
+    "start_m": 4675,
+    "end_m": 0,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | pit_ai_yield": [
+   {
+    "name": "ai_override_pityield",
+    "start_m": 4270,
+    "end_m": 4722,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | ai_flying_lap_trigger": [
+   {
+    "name": "ai_flying_lap_trigger",
+    "start_m": 4463,
+    "end_m": 4805,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | canned_event_failure,canned_event_fault": [
+   {
+    "name": "faults_and_failures_00",
+    "start_m": 5308,
+    "end_m": 5307,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | canned_event_wheel_lockup": [
+   {
+    "name": "lockup_zone_01",
+    "start_m": 456,
+    "end_m": 522,
+    "crosses_line": false
+   },
+   {
+    "name": "lockup_zone_02",
+    "start_m": 1922,
+    "end_m": 1999,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | canned_event_wheel_lockup": [
+   {
+    "name": "lockup_zone_pit",
+    "start_m": 2143,
+    "end_m": 2308,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | canned_event_wheel_fault": [
+   {
+    "name": "faults_and_failures_tyres",
+    "start_m": 3756,
+    "end_m": 4463,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | sector_1,spch_vo_trig": [
+   {
+    "name": "sector1",
+    "start_m": 0,
+    "end_m": 2222,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | sector_2,spch_vo_trig": [
+   {
+    "name": "sector2",
+    "start_m": 2222,
+    "end_m": 4370,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | sector_3,spch_vo_trig": [
+   {
+    "name": "sector3",
+    "start_m": 4370,
+    "end_m": 5511,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | spd_trp": [
+   {
+    "name": "speed_trap",
+    "start_m": 291,
+    "end_m": 324,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | rolling_start_zone": [
+   {
+    "name": "rollingstart_osq",
+    "start_m": 4703,
+    "end_m": 5308,
+    "crosses_line": false
+   },
+   {
+    "name": "rollingstart_tt",
+    "start_m": 4891,
+    "end_m": 5391,
+    "crosses_line": false
+   },
+   {
+    "name": "rollingstart_fly",
+    "start_m": 4891,
+    "end_m": 5391,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | ai_pit_trigger": [
+   {
+    "name": "pit_trigger_ai",
+    "start_m": 0,
+    "end_m": 5511,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | plr_pit_trgr": [
+   {
+    "name": "pit_trigger_player",
+    "start_m": 1528,
+    "end_m": 4828,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | pit_lim_on": [
+   {
+    "name": "pit_limiter_on",
+    "start_m": 1528,
+    "end_m": 4348,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | drl": [
+   {
+    "name": "drl_pit",
+    "start_m": 0,
+    "end_m": 5511,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | suggested_gear": [
+   {
+    "name": "gear_10",
+    "start_m": 701,
+    "end_m": 936,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_30",
+    "start_m": 1208,
+    "end_m": 1576,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_35",
+    "start_m": 1576,
+    "end_m": 1762,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_40",
+    "start_m": 1815,
+    "end_m": 2065,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_50",
+    "start_m": 2168,
+    "end_m": 2506,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_70",
+    "start_m": 2812,
+    "end_m": 3057,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_100",
+    "start_m": 3880,
+    "end_m": 4105,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_110",
+    "start_m": 4105,
+    "end_m": 4435,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_120",
+    "start_m": 4504,
+    "end_m": 4904,
+    "crosses_line": false
+   },
+   {
+    "name": "gear_0",
+    "start_m": 5499,
+    "end_m": 599,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | illegal_overtake_distance": [
+   {
+    "name": "illegal_overtake_distance",
+    "start_m": 5337,
+    "end_m": 5511,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | first_corner_zone": [
+   {
+    "name": "first_corner",
+    "start_m": 5317,
+    "end_m": 798,
+    "crosses_line": true
+   }
+  ],
+  "pit_1 | pit_lane_entry_zone": [
+   {
+    "name": "pitlane_entry_zone",
+    "start_m": 1343,
+    "end_m": 1528,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | ": [
+   {
+    "name": "pitlane_exit_zone",
+    "start_m": 4348,
+    "end_m": 4828,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | show_pitstop_zone": [
+   {
+    "name": "pitlane_visibility",
+    "start_m": 1343,
+    "end_m": 4828,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | crowd_excitement_zone": [
+   {
+    "name": "crowd_excitement_02",
+    "start_m": 2396,
+    "end_m": 3388,
+    "crosses_line": false
+   },
+   {
+    "name": "crowd_excitement_01",
+    "start_m": 5042,
+    "end_m": 743,
+    "crosses_line": true
+   }
+  ],
+  "pit_1 | pit_ent_osd": [
+   {
+    "name": "pitlane_entry_osd",
+    "start_m": 1343,
+    "end_m": 1528,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | tt_invalidate_lap": [
+   {
+    "name": "tt_invalidate_lap",
+    "start_m": 4656,
+    "end_m": 5308,
+    "crosses_line": false
+   }
+  ],
+  "pit_1 | pit_sc_exempt": [
+   {
+    "name": "pit_safety_car_exemption",
+    "start_m": 1343,
+    "end_m": 1528,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | grid_park_osd": [
+   {
+    "name": "grid_park_osd",
+    "start_m": 5261,
+    "end_m": 50,
+    "crosses_line": true
+   }
+  ],
+  "pit_1 | inside_pit": [
+   {
+    "name": "pit_inside_pitlane",
+    "start_m": 1343,
+    "end_m": 4828,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | drs_det": [
+   {
+    "name": "drs_detection_1_1",
+    "start_m": 605,
+    "end_m": 1726,
+    "crosses_line": false
+   },
+   {
+    "name": "drs_detection_1_2",
+    "start_m": 3492,
+    "end_m": 3503,
+    "crosses_line": false
+   },
+   {
+    "name": "drs_detection_2_1",
+    "start_m": 5207,
+    "end_m": 5211,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | drs_act": [
+   {
+    "name": "drs_activation_1",
+    "start_m": 608,
+    "end_m": 1670,
+    "crosses_line": false
+   },
+   {
+    "name": "drs_activation_3",
+    "start_m": 1775,
+    "end_m": 2377,
+    "crosses_line": false
+   },
+   {
+    "name": "drs_activation_2",
+    "start_m": 5305,
+    "end_m": 368,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | x_mode": [
+   {
+    "name": "x_mode_1",
+    "start_m": 608,
+    "end_m": 1670,
+    "crosses_line": false
+   },
+   {
+    "name": "x_mode_3",
+    "start_m": 1775,
+    "end_m": 2377,
+    "crosses_line": false
+   },
+   {
+    "name": "x_mode_2",
+    "start_m": 5305,
+    "end_m": 368,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | ers_over_det": [
+   {
+    "name": "ers_override_detection_1",
+    "start_m": 4897,
+    "end_m": 506,
+    "crosses_line": true
+   }
+  ],
+  "maintrack | ers_over_act": [
+   {
+    "name": "ers_override_activation_1",
+    "start_m": 5129,
+    "end_m": 5146,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | drl": [
+   {
+    "name": "drl_own_00",
+    "start_m": 317,
+    "end_m": 621,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_01",
+    "start_m": 1600,
+    "end_m": 1771,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_02",
+    "start_m": 2334,
+    "end_m": 2514,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_03",
+    "start_m": 2518,
+    "end_m": 2742,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_04",
+    "start_m": 2999,
+    "end_m": 3168,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_05",
+    "start_m": 3175,
+    "end_m": 3407,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_06",
+    "start_m": 3441,
+    "end_m": 3770,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_07",
+    "start_m": 3903,
+    "end_m": 4327,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_08",
+    "start_m": 4369,
+    "end_m": 4532,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_09",
+    "start_m": 4610,
+    "end_m": 4745,
+    "crosses_line": false
+   },
+   {
+    "name": "drl_own_10",
+    "start_m": 4752,
+    "end_m": 5234,
+    "crosses_line": false
+   }
+  ],
+  "maintrack | marshal_light_zone": [
+   {
+    "name": "local_hazard_zone_1",
+    "start_m": 874,
+    "end_m": 1400,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_2",
+    "start_m": 1400,
+    "end_m": 2126,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_3",
+    "start_m": 2126,
+    "end_m": 2466,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_4",
+    "start_m": 2466,
+    "end_m": 2753,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_5",
+    "start_m": 2753,
+    "end_m": 2981,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_6",
+    "start_m": 2981,
+    "end_m": 3590,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_7",
+    "start_m": 3590,
+    "end_m": 3831,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_8",
+    "start_m": 3831,
+    "end_m": 4061,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_9",
+    "start_m": 4061,
+    "end_m": 4310,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_10",
+    "start_m": 4310,
+    "end_m": 4766,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_11",
+    "start_m": 4766,
+    "end_m": 4886,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_12",
+    "start_m": 4886,
+    "end_m": 5018,
+    "crosses_line": false
+   },
+   {
+    "name": "local_hazard_zone_13",
+    "start_m": 5018,
+    "end_m": 874,
+    "crosses_line": true
+   }
+  ]
+ },
+ "drl_lead": [
+  {
+   "brake_m": 295,
+   "lead_m": 295
+  },
+  {
+   "brake_m": 1510,
+   "lead_m": null
+  },
+  {
+   "brake_m": 2321,
+   "lead_m": null
+  },
+  {
+   "brake_m": 2516,
+   "lead_m": 182
+  },
+  {
+   "brake_m": 2621,
+   "lead_m": 103
+  },
+  {
+   "brake_m": 3406,
+   "lead_m": 231
+  },
+  {
+   "brake_m": 3621,
+   "lead_m": 180
+  },
+  {
+   "brake_m": 3986,
+   "lead_m": 83
+  },
+  {
+   "brake_m": 4186,
+   "lead_m": 283
+  },
+  {
+   "brake_m": 4396,
+   "lead_m": 27
+  },
+  {
+   "brake_m": 4606,
+   "lead_m": 237
+  },
+  {
+   "brake_m": 4756,
+   "lead_m": 4
+  }
+ ],
+ "gear_lead": [
+  {
+   "brake_m": 295,
+   "lead_m": 307
+  },
+  {
+   "brake_m": 1510,
+   "lead_m": 302
+  },
+  {
+   "brake_m": 2321,
+   "lead_m": 153
+  },
+  {
+   "brake_m": 2516,
+   "lead_m": 348
+  },
+  {
+   "brake_m": 2621,
+   "lead_m": 453
+  },
+  {
+   "brake_m": 3406,
+   "lead_m": 594
+  },
+  {
+   "brake_m": 3621,
+   "lead_m": null
+  },
+  {
+   "brake_m": 3986,
+   "lead_m": 106
+  },
+  {
+   "brake_m": 4186,
+   "lead_m": 81
+  },
+  {
+   "brake_m": 4396,
+   "lead_m": 291
+  },
+  {
+   "brake_m": 4606,
+   "lead_m": 102
+  },
+  {
+   "brake_m": 4756,
+   "lead_m": 252
+  }
+ ]
+}
