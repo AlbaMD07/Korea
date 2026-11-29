@@ -1,0 +1,93 @@
+{
+ "ers": {
+  "MediumDeployFactor": 0.8,
+  "MediumDerateFactor": 0.2,
+  "HarvestTorqueFactor": 0.8,
+  "HarvestLimitMGUK": 7970000,
+  "HarvestLimitQualifyingMGUK": 7700000,
+  "HotLapDeployFactor": 0.8,
+  "HotLapDerateFactor": 0.2,
+  "OverrideDetectionLapProgress": 0.0701,
+  "OverrideActivationLapProgress": 0.0901
+ },
+ "author_model": {
+  "harvest_uncapped_mj": 7.849,
+  "net_mj": 1.241,
+  "cap_use": 0.872,
+  "deploy_mj_per_km": 1.198
+ },
+ "net_zero_model": {
+  "net_mj": 0.06,
+  "cap_use": 1.0,
+  "deploy_mj_per_km": 1.38,
+  "cap_mj": 7.7
+ },
+ "race_model": {
+  "harvest_uncapped_mj": 7.678,
+  "net_mj": 0.057,
+  "cap_use": 0.963,
+  "deploy_mj_per_km": 1.381
+ },
+ "grid_top": [
+  [
+   0.063,
+   0.8,
+   0.2,
+   0.8,
+   7.7,
+   0.06,
+   1.0,
+   1.38
+  ],
+  [
+   0.119,
+   0.85,
+   0.3,
+   0.9,
+   8.2,
+   0.07,
+   1.0,
+   1.47
+  ],
+  [
+   0.127,
+   0.8,
+   0.1,
+   0.9,
+   7.6,
+   -0.02,
+   1.0,
+   1.38
+  ],
+  [
+   0.184,
+   0.8,
+   0.1,
+   1.0,
+   7.8,
+   0.18,
+   1.0,
+   1.38
+  ],
+  [
+   0.184,
+   0.8,
+   0.25,
+   0.8,
+   7.8,
+   0.18,
+   1.0,
+   1.38
+  ],
+  [
+   0.185,
+   0.85,
+   0.2,
+   1.0,
+   8.1,
+   -0.03,
+   1.0,
+   1.47
+  ]
+ ]
+}

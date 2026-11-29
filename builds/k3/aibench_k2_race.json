@@ -1,0 +1,24 @@
+[
+ {
+  "ai_difficulty": 60,
+  "track_id": -1,
+  "session_type": 15,
+  "session": "race",
+  "total_laps": 5,
+  "file": "race_20261129_k2.kmtrec",
+  "date": "race_20261129_k2.kmtrec",
+  "cars": 22,
+  "ai_cars": 21,
+  "ai_best": 102.635,
+  "ai_top5_median": 103.161,
+  "ai_field_median": 105.192,
+  "ai_best_spread": 0.299,
+  "ai_clean_laps": 84,
+  "user_best": 101.965,
+  "user_median": 102.439,
+  "ai_best_over_user_best": 1.007,
+  "user_race_s": 514.64,
+  "best_ai_race_s": 521.34,
+  "finish_gap_user_minus_best_ai_s": -6.7
+ }
+]

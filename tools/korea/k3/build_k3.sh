@@ -17,6 +17,7 @@ rm -rf $W/fixed && mv $W/fixed_fom $W/fixed
 (cd $K/package && $PY $R/tools/korea/d2/finish_d2.py $V) > $W/finish_k3.log
 $PY tools/korea/d2/brake_cap_korea.py $W/d2/package $W/d2cap/package
 $PY tools/korea/d2/retable.py $W/d2cap/package
+export FOM_FORCE=${FOM_FORCE-'{"f1_2025_vehicle_package": {"c2589": 25}}'}   # lesson 8: fom_gate finds T5 25 m late again at K3
 if [ -n "$FOM_FORCE" ]; then
   (cd $K/package && $PY $R/tools/korea/d2/fom_shift_korea.py $R/$W/d2cap/package $R/$W/k2fom/package)
   $PY tools/korea/d2/brake_cap_korea.py $W/k2fom/package $W/k2cap/package

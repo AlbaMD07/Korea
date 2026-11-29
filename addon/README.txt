@@ -22,6 +22,13 @@ Known issues (see docs/reviews/KOREA_AUDIT.md)
 - The track map video in the broadcast intro is Zandvoort's (no Korea video exists).
 
 Changelog
+- 1.3.0 (K3), from your K2 race (difficulty 60: the AI too quick, overtake mode from lap 1):
+  - Overtake mode: the detection point onto the main straight (0.877 of the lap), as EA's Bahrain, so nobody has it
+    before the end of lap 1 (it was just after T1, 430 m into the race).
+  - The AI 1.1% slower at every difficulty: difficulty 60 at EA's median track (it was at the quick end of EA's range;
+    your best was only 0.7% quicker than the fastest AI's, against ~2.6% on stock tracks).
+  - ERS re-set by the net-zero rule on the slower lap (qualifying cap 7.7 MJ, deploy 0.8, derate 0.2); the slider and
+    lb_min_time (87.917 s) from the new records.
 - 1.2.0 (K2): the AI at EA's standard.
   - EA's AI car model (Bahrain's, all seven table types) for every team.
   - A new racing line, at least 1.4 m of asphalt each side of the car everywhere (Pajko's ran within 1.4 m of a kerb

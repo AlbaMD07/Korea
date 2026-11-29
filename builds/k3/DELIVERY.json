@@ -1,0 +1,26 @@
+{
+ "file": "Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon",
+ "bytes": 1019681767,
+ "sha256": "e95b025e5b7c6ab625fcd045498b667aab77539e97a4d32e0c583597d6e52da8",
+ "parts": [
+  {
+   "name": "Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part0",
+   "bytes": 419430400,
+   "sha256": "f4663b4feb41f158823c607faf5ee583b3642b9d8a1892d03d12d67b01f4d49c"
+  },
+  {
+   "name": "Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part1",
+   "bytes": 419430400,
+   "sha256": "be3be34b09b6c16ff03292a08c73a776329914565300d8348dfcbd60ec4ffce4"
+  },
+  {
+   "name": "Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part2",
+   "bytes": 180820967,
+   "sha256": "47fe262464b76f09454a254cd78abdd227427a4e471033919265ae22849ba793"
+  }
+ ],
+ "windows": [
+  "copy /b \"Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part0\" + \"Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part1\" + \"Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon.part2\" \"Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon\"",
+  "certutil -hashfile \"Korea International Circuit - 1.3.0_PRIVATE.swoftyaddon\" SHA256"
+ ]
+}

@@ -124,3 +124,10 @@ nothing is proposed until it is asked for.
 3. **K3: the cue,** from a recorded race on K2 (the user brakes where they brake; Delhi lesson 18).
 4. **K4, proposed: the 119 run-off holes** (plugged by KMT's seam plugs on the drawn ground's height, every existing
    triangle kept; KMT 119: insert into cells, never repack after adding), and anything the user sees in game.
+
+## 12. After the user's K2 race (29 Nov 2026)
+
+| Finding | Measure | Fix |
+|---|---|---|
+| Overtake mode on lap 1 | K2's detection at 0.077 of the lap; EA's Bahrain at 0.910 (one point, onto the main straight) | K3: 0.877, onto the main straight (lesson 11) |
+| AI too quick at difficulty 60 | fastest AI best ÷ user best 1.007 (stock ~1.026); won by 6.7 s (stock ~9.6); quicker all round; 0.635 step 1.160 against EA's median 1.173 | K3: ×1.0108, the 0.635 step at EA's median (lesson 12); confirm with a race |

@@ -24,7 +24,9 @@
 
 1. **K1 (built), "does it load in every mode, hold under the car, and carry its own names and values?"**
 2. **K2 (built), "the AI at EA's standard"**: `tools/korea/d2/build_k2.sh`.
-3. **K3, "the cue where the user brakes"**: from the K2 race (Delhi D3).
-4. **K4, proposed: the run-off holes** and what the user sees in game.
+3. **K3 (built), from the K2 race:** overtake mode from lap 2 (EA's Bahrain), the AI at EA's median at difficulty 60
+   (`builds/k3/NOTES.md`).
+4. **K4, "the cue where the user brakes"**: from a race braking at red (Delhi D3).
+5. **K5, proposed: the run-off holes** and what the user sees in game.
 
 Each build runs the gates (constitution §10) and works down `docs/LESSONS_CHECKLIST.md` before its zip.
