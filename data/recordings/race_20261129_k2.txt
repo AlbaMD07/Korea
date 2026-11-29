@@ -1,0 +1,5 @@
+The user's race on K2 / Swofty 1.2.0, 29 Nov 2026 (kmt_20261129_225252.kmtrec, 26.7 MB, sha256 786f078cac5ec7072eb847518b866469046f58d0613e9eced9f029584e03d352).
+Kept in third_party_private/recordings/race_20261129_k2.kmtrec (git-ignored: raw telemetry).
+Race, difficulty 60, 5 laps, 21 AI, started P3, 4 flashbacks. The user: "seemed to have overtake mode from the get go. AI too quick."
+aibench: user best 101.965 s, fastest AI best 102.635 s (1.007; stock ~1.026), finish gap user - best AI -6.7 s.
+Clean full laps: user 103.12 / 102.38 / 102.26 s; top-5 AI bests 103.21-104.23 s (median 103.72).

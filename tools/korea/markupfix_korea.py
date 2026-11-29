@@ -10,8 +10,8 @@ Article 12, with Korea's turns).
 2 suggested gear: Dubai lesson 53 / Aragón 25. From 150 m before the lap simulation's human braking point to 70 m past
   the slowest point, one zone per official turn with a 15 km/h drop, `gear` empty; a complex hands over at the slowest
   point.
-3 ERS overtake point, EA's rule (KMT community §2): detection 3 m before the slowest point of the slow corner onto the
-  longest straight (T3, onto the 1.17 km back straight), activation 107 m later. Written to the markup (ers_over_det /
+3 ERS overtake point, EA's Bahrain (lesson 11): detection 3 m before the slowest point of the slow corner onto the main
+  straight (the run that crosses the timing line), activation 107 m later. Written to the markup (ers_over_det /
   ers_over_act) and to the manifest's lap fractions (OverrideDetection/ActivationLapProgress), which Pajko keeps equal.
 4 straight-mode zones end inside their braking zone (KMT community §2): any x_mode or drs_act zone ending before the
   next braking onset (deceleration over 8 m/s2, Dubai lesson 109) is extended to onset + 15 m. The x-mode minimap
@@ -189,9 +189,13 @@ def overtake_and_xmode(res, man, corners, L):
     i_tm = next(i for i, r in enumerate(res) if r.type == "TM")
     tm = bxml.parse(res[i_tm].fragments[0].data())
     ml = tm.root.find("MarkupList")
-    # the slow corner onto the longest straight: the corner whose exit has the longest run to the next onset
+    # Korea K3 (lesson 11): EA's Bahrain has one overtake point, detection 0.910 of the lap, onto the main straight, so
+    # nobody can have overtake mode before the end of lap 1. "The slow corner onto the longest straight" put Korea's
+    # just after T1 (0.077): the user, starting P3, had overtake mode on lap 1. The point is the slow corner whose run
+    # crosses the timing line (onto the main straight); the longest-straight rule only where none does.
     run = [((corners[(k + 1) % len(corners)]["onset"] - c["slowest"]) % L, c) for k, c in enumerate(corners)]
-    slow = max(run, key=lambda x: x[0])[1]
+    cross = [x for x in run if x[1]["slowest"] + x[0] >= L]
+    slow = (cross[0] if cross else max(run, key=lambda x: x[0]))[1]
     det, act = (slow["slowest"] + OVT_DET_M) % L, (slow["slowest"] + OVT_ACT_M) % L
     rep = {"overtake_corner_slowest_m": round(slow["slowest"]), "straight_m": round(max(run, key=lambda x: x[0])[0]),
            "detection_m": round(det), "activation_m": round(act)}
