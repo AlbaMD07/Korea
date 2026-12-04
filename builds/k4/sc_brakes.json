@@ -1,0 +1,398 @@
+{
+ "bahrain": {
+  "0": {
+   "min_radius_m": 22,
+   "arc_m": 274,
+   "curvature": [
+    1.07,
+    1.09,
+    1.08,
+    1.09
+   ]
+  },
+  "10": {
+   "min_radius_m": 43,
+   "arc_m": 288,
+   "curvature": [
+    1.07,
+    1.13,
+    1.09,
+    1.09
+   ]
+  },
+  "20": {
+   "min_radius_m": 93,
+   "arc_m": 110,
+   "curvature": [
+    1.09,
+    1.09,
+    1.09,
+    1.08
+   ]
+  },
+  "30": {
+   "min_radius_m": 32,
+   "arc_m": 166,
+   "curvature": [
+    1.08,
+    1.08,
+    1.08,
+    1.08
+   ]
+  },
+  "40": {
+   "min_radius_m": 24,
+   "arc_m": 298,
+   "curvature": [
+    1.11,
+    1.1,
+    1.1,
+    1.09
+   ]
+  },
+  "50": {
+   "min_radius_m": 24,
+   "arc_m": 48,
+   "curvature": [
+    1.11,
+    1.1,
+    1.1,
+    1.1
+   ]
+  },
+  "60": {
+   "min_radius_m": 62,
+   "arc_m": 280,
+   "curvature": [
+    1.08,
+    1.09,
+    1.1,
+    1.1
+   ]
+  },
+  "70": {
+   "min_radius_m": 61,
+   "arc_m": 234,
+   "curvature": [
+    1.15,
+    1.16,
+    1.15,
+    1.14
+   ]
+  },
+  "80": {
+   "min_radius_m": 60,
+   "arc_m": 92,
+   "curvature": [
+    1.1,
+    1.09,
+    1.1,
+    1.09
+   ]
+  },
+  "90": {
+   "min_radius_m": 2,
+   "arc_m": 146,
+   "curvature": [
+    1.05,
+    1.06,
+    1.06,
+    1.06
+   ]
+  }
+ },
+ "kmt": {
+  "0": {
+   "s": 476,
+   "min_radius_m": 25,
+   "arc_m": 158,
+   "like_bahrain": 40,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.11,
+    1.1,
+    1.1,
+    1.09
+   ]
+  },
+  "1": {
+   "s": 1770,
+   "min_radius_m": 19,
+   "arc_m": 82,
+   "like_bahrain": 0,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.07,
+    1.09,
+    1.08,
+    1.09
+   ]
+  },
+  "2": {
+   "s": 2497,
+   "min_radius_m": 18,
+   "arc_m": 138,
+   "like_bahrain": 0,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.07,
+    1.09,
+    1.08,
+    1.09
+   ]
+  },
+  "3": {
+   "s": 2638,
+   "min_radius_m": 27,
+   "arc_m": 86,
+   "like_bahrain": 40,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.11,
+    1.1,
+    1.1,
+    1.09
+   ]
+  },
+  "4": {
+   "s": 2727,
+   "min_radius_m": 22,
+   "arc_m": 208,
+   "like_bahrain": 0,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.07,
+    1.09,
+    1.08,
+    1.09
+   ]
+  },
+  "5": {
+   "s": 3138,
+   "min_radius_m": 97,
+   "arc_m": 156,
+   "like_bahrain": 20,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.09,
+    1.09,
+    1.09,
+    1.08
+   ]
+  },
+  "6": {
+   "s": 3323,
+   "min_radius_m": 84,
+   "arc_m": 164,
+   "like_bahrain": 20,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.09,
+    1.09,
+    1.09,
+    1.08
+   ]
+  },
+  "7": {
+   "s": 3586,
+   "min_radius_m": 28,
+   "arc_m": 158,
+   "like_bahrain": 30,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.08,
+    1.08,
+    1.08
+   ]
+  },
+  "8": {
+   "s": 3768,
+   "min_radius_m": 22,
+   "arc_m": 156,
+   "like_bahrain": 0,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.07,
+    1.09,
+    1.08,
+    1.09
+   ]
+  },
+  "9": {
+   "s": 4025,
+   "min_radius_m": 66,
+   "arc_m": 150,
+   "like_bahrain": 60,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.09,
+    1.1,
+    1.1
+   ]
+  },
+  "10": {
+   "s": 4175,
+   "min_radius_m": 64,
+   "arc_m": 106,
+   "like_bahrain": 60,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.09,
+    1.1,
+    1.1
+   ]
+  },
+  "11": {
+   "s": 4284,
+   "min_radius_m": 63,
+   "arc_m": 206,
+   "like_bahrain": 60,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.09,
+    1.1,
+    1.1
+   ]
+  },
+  "12": {
+   "s": 4511,
+   "min_radius_m": 52,
+   "arc_m": 152,
+   "like_bahrain": 80,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.1,
+    1.09,
+    1.1,
+    1.09
+   ]
+  },
+  "13": {
+   "s": 4747,
+   "min_radius_m": 31,
+   "arc_m": 132,
+   "like_bahrain": 30,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.08,
+    1.08,
+    1.08
+   ]
+  },
+  "14": {
+   "s": 4889,
+   "min_radius_m": 32,
+   "arc_m": 196,
+   "like_bahrain": 30,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.08,
+    1.08,
+    1.08,
+    1.08
+   ]
+  },
+  "15": {
+   "s": 5110,
+   "min_radius_m": 2,
+   "arc_m": 220,
+   "like_bahrain": 90,
+   "curvature_before": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "curvature_after": [
+    1.05,
+    1.06,
+    1.06,
+    1.06
+   ]
+  }
+ },
+ "changed": [
+  "f1_safetycar_package/safety_car/safety_car.brakelinesettings",
+  "f1_safetycar_package/safety_car_2/safety_car_2.brakelinesettings"
+ ]
+}

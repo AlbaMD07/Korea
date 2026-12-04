@@ -1,0 +1,30 @@
+{
+ "fan_flag": {
+  "cloth_px": 354,
+  "texture": [
+   1024,
+   256,
+   7
+  ],
+  "resources": 15
+ },
+ "crowd_flag": {
+  "texture": [
+   512,
+   256,
+   7
+  ],
+  "resources": 15
+ },
+ "placements": {
+  "fan_flags": 149,
+  "fan_korean": 74,
+  "fan_after": {
+   "flag_01_b": 41,
+   "flag_kor1": 74,
+   "flag_01_e": 21,
+   "flag_01_d": 13
+  },
+  "crowd_flags_korean": 36
+ }
+}

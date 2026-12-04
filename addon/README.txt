@@ -15,13 +15,26 @@ Install
 3. The track code is "korea", a new code (Pajko's). Back up your saves before a Career weekend: a new track code once
    crashed career weekends on another track (Kuwait). Grand Prix and Time Trial are not affected by that.
 
-Known issues (see docs/reviews/KOREA_AUDIT.md)
-- The braking cue (red) is the game's, drawn from the rebuilt AI records; it is not yet set from where you brake.
-  Race at difficulty 60 and brake at the start of red, recorded: the next build sets each corner from that.
-- 119 small gaps (0.5-1.1 m2) in the run-off ground, 1.4-15 m past the track edge: a proposal for a later build.
-- The track map video in the broadcast intro is Zandvoort's (no Korea video exists).
+Known issues (see docs/reviews/KOREA_PUBLISH_AUDIT.md)
+- The broadcast intro's track-map video is Zandvoort's: no Korea video exists, and none can be made here.
+- No trivia on loading screens (a new track code gets none of the career's per-track rows).
+- 119 thin seams (0.5-1.1 m2) in the run-off grass, 1.4-15 m past the track edge: a proposal for a later build.
+- Three of the five menu pictures are the same grass-level shot (Pajko's).
+- A start-light board hangs from a gantry on the back straight, besides the two over the grid (Pajko's).
 
 Changelog
+- 1.4.0 (K4), the publish audit (docs/reviews/KOREA_PUBLISH_AUDIT.md):
+  - Korean flags in the crowd: 110 of its 203 flags (74 waving fan flags, all 36 large crowd flags); there were none
+    (Brazil 81, Spain 59, Mexico 36, England 27). Drawn by the flag's official construction, in full colour.
+  - Pit lane: the speed limit 80 km/h, as the AI's limiter line and the pit-lane sign (it was Zandvoort's 60); pit-stop
+    times from Korea's own pit lane (26.5 s dry); the pit-exit zone made readable (Pajko's had no type); the pit
+    lock-up zone at the pit entry.
+  - The safety car lines up on the pole side (pole is on the right), and corners like EA's (Bahrain's per-corner
+    settings by corner radius; they were all 1.0); a Mercedes, as at the Korean GP.
+  - No more Dutch identity in the database: the nationality and the league text were Zandvoort's.
+  - AI lock-ups in the five heavy braking zones (Pajko's two sat after their corners); the winner's celebration lap.
+  - Swofty's classic-car difficulty tables scaled to Korea's lap (they were Zandvoort's).
+  - Trophy and other leftovers from Zandvoort set from the stock tracks most like Korea.
 - 1.3.0 (K3), from your K2 race (difficulty 60: the AI too quick, overtake mode from lap 1):
   - Overtake mode: the detection point onto the main straight (0.877 of the lap), as EA's Bahrain, so nobody has it
     before the end of lap 1 (it was just after T1, 430 m into the race).

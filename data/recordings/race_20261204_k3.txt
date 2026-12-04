@@ -1,0 +1,7 @@
+The user's race on K3 / Swofty 1.3.0, 4 Dec 2026 (kmt_20261204_181200.kmtrec, 25.8 MB, sha256
+93ecec6e4d145f1d24ec241fcb4ebbe5533b378645eec171e84580ea1357d823), the Bahrain car setup. The user: "Amazing race".
+Kept in third_party_private/recordings/race_20261204_k3.kmtrec (git-ignored).
+Race, difficulty 60, 5 laps, 21 AI, 2 flashbacks; 9 collisions and 2 penalties, all on lap 1; every car finished.
+aibench: user best 100.689 s, fastest AI best 103.419 s (1.027; the user's stock ~1.026), the user won by 12.09 s (stock ~9.6, Delhi D2 12.2).
+AI under 60 km/h only queueing at T1 (20 of 84 laps; the AI's median minimum 77 km/h = the user's 73-83) and T3 (6 of 84).
+The user's braking against the red (laps 2-5, within ~5 m lap to lap): T1 -13, T3 -19, T4 -36, T10 +18, T15 -9 m (- = before the red).

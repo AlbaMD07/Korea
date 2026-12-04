@@ -119,6 +119,26 @@
    "value": "90.719",
    "was": "66.102 (Zandvoort's)",
    "why": "0.933 x the F1 2026 slider at difficulty 100 (97.2335 s, Pajko's; Aragon lesson 25: EA's median ratio). Correctness only, not a pace lever (Dubai 116-122); re-derived with the slider in K2"
+  },
+  "nationality": {
+   "value": "default",
+   "was": "netherlands (Zandvoort's)",
+   "why": "the database has no Korean nationality (25 values in use); EA's own value for a track without one is Sochi's 'default'. An invented 'south_korea' could mean nothing to the game"
+  },
+  "league_description": {
+   "value": "lng_track_korea_league",
+   "was": "lng_calendar_league_event_desc_nld (the Dutch text)",
+   "why": "Korea's own text (lang.set), as KMT's league text"
+  },
+  "MirrorSafetyCarOnGrid": {
+   "value": "True",
+   "was": "False (Zandvoort's)",
+   "why": "EA pairs it with PoleOnRight (6 of the 7 tracks with pole on the right: True); Korea's pole is on the right (K1, measured), and the neighbours say True"
+  },
+  "trophyType": {
+   "value": "trophy_open_b",
+   "was": "trophy_open_a (Zandvoort's)",
+   "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
   }
  },
  "track_data": {
@@ -135,6 +155,10 @@
    "TrackGeneralData_0.weekend_day": {
     "value": "4",
     "why": "Sunday 4 Oct 2026, as 2013's first weekend of October; no 2026 race that day (Singapore 11 Oct, Austin 25 Oct)"
+   },
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
    }
   },
   "sprint_f1_2026": {
@@ -145,6 +169,10 @@
    "TrackGeneralData_0.weekend_day": {
     "value": "4",
     "why": "as f1_2026"
+   },
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
    }
   },
   "f1": {
@@ -155,6 +183,106 @@
    "TrackGeneralData_0.weekend_day": {
     "value": "6",
     "why": "Sunday 6 Oct 2024 (the 2013 race's date)"
+   },
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   },
+   "TrackPitData_0.pitSpeedLimit": {
+    "value": "80",
+    "was": "60 (Zandvoort's)",
+    "why": "the AI's pit limiter line is at 80 km/h (K2, Delhi lesson 17: line and limit together); EA's majority (20 of 26)"
+   },
+   "TrackPitData_0.pitStopTime_Dry": {
+    "value": "26.5",
+    "was": "29",
+    "why": "EA's fit over 25 stock tracks (0.40 x pit loss + 19.32, KMT own_values_ops); Korea's pit loss 18.4 s (pitloss.py on K3: pit block 33.5 s, main 15.1 s)"
+   },
+   "TrackPitData_0.pitStopTime_Wet": {
+    "value": "31.5",
+    "was": "34",
+    "why": "dry + 5 s, Bahrain's wet margin"
+   },
+   "TrackSafetyCarData_0.safety_car_vehicle": {
+    "value": "safety_car_mercedes",
+    "was": "safety_car_aml",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value); the Korean GP's safety car was a Mercedes"
+   }
+  },
+  "f2": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   },
+   "TrackPitData_0.pitStopTime_Dry": {
+    "value": "39",
+    "was": "35.7",
+    "why": "Bahrain's F2 figure (37) x Korea's F1 figure over Bahrain's (26.5 / 25), KMT's rule"
+   },
+   "TrackPitData_0.pitStopTime_Wet": {
+    "value": "44",
+    "was": "40.7",
+    "why": "dry + Bahrain's F2 wet margin (5 s)"
+   }
+  },
+  "sprint_f1_2023": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "sprint_f1_2024": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2023": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "sprint_f1_2025": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2024": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "sprint_multiclass": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2025_sprint": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2025": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2026_sprint": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
+   }
+  },
+  "f2_2026": {
+   "TrackGeneralData_0.trophyType": {
+    "value": "trophy_open_b",
+    "why": "the nearest stock tracks by pace (similar.py: Texas, Singapore, Shanghai), KMT own_values_ops.py's rule (their most common value)"
    }
   }
  },
@@ -168,9 +296,12 @@
   "Session Start Times_0.*": "Zandvoort's 15:00 race; the Korean GP started at 15:00 local",
   "TrackPitData_0.*": "pit loss and limit in K2 (Delhi lesson 17: the limiter line and the database limit together)",
   "TrackCrowds_0.defaultAssetGroup": "Zandvoort's 'mild', as Suzuka's and Shanghai's (an October race in a mild climate)",
-  "TrackVideo_0.value": "Zandvoort's broadcast map video: no Korea video exists; a known issue",
+  "TrackVideo_0.value": "Zandvoort's broadcast map video (track_map/zandvoort.bk2): no Korea video exists and none can be made here (Bink 2). Known issue",
   "f2 / historic datasets' dates": "EA's per-season calendars for seasons Korea never raced in: kept",
-  "f1cg_* difficulty tables": "Swofty's classic packages: re-derived with the slider in K2"
+  "f1cg_* difficulty tables": "Swofty's classic packages: re-derived with the slider in K2",
+  "Track.Tyres_0.tyre_grip_modifier, ERSSettings.*": "calibration: K3's race at difficulty 60 matched the user's stock gap (1.027, a 12.1 s win); KMT H99: a grip or ERS value changes the AI more than the player",
+  "TrackAudioCommentatorOverride": "Zandvoort's commentator2_alt1 is the neighbours' choice too (Texas, Singapore)",
+  "track_trivia, specialist objectives, replay hero shots, practice programmes": "a new code gets none of the career's per-track rows under activation (KMT LESSONS_LEARNED): no Zandvoort trivia shows; Korea has none either"
  },
  "names": {
   "title": "Korea",
@@ -186,6 +317,108 @@
   "stat_corners": "18",
   "stat_length": "5.615 km / 3.489 miles",
   "stat_record": "1:39.605",
-  "stat_record_holder": "Sebastian Vettel (2011)"
+  "stat_record_holder": "Sebastian Vettel (2011)",
+  "league": "A 5.6 km anticlockwise circuit in Yeongam, on South Korea's south-west coast: a 1.2 km back straight into a hairpin and a tight, walled final sector."
+ },
+ "track_f1cg": {
+  "why": "Swofty's classic packages have no AI records; their slider times were Zandvoort's (a 4.26 km lap, ~68-78 s against Korea's ~88-99 s). Each step scaled by Korea's F1 2026 table over Zandvoort's (Dubai slider.py; finish_d2's rule, which missed them: the database dump holds no f1cg fields)",
+  "fields": {
+   "ai_track_difficulties.f1cg_classics_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2010_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2011_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2012_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2013_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2014_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2015_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2016_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2017_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2018_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2019_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2020_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2021_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2022_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2023_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f1_2024_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2017_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2018_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2019_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2020_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2021_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2022_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2023_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   },
+   "ai_track_difficulties.f1cg_f2_2024_vehicle_package.time": {
+    "value": "96.4988,96.0226,95.4598,94.5161,93.7207,93.2717,92.3480,91.7277,91.2453,90.6748",
+    "was": "77.8433,75.9416,74.0268,72.097,70.2011,69.2311,68.2716,67.8281,67.4384,67.0507 (Zandvoort's)"
+   }
+  }
  }
 }

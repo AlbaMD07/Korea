@@ -11,6 +11,8 @@ for k, v in {**VAL["measured_from_the_package"], **{k: v for k, v in VAL["track"
 for ds, fields in VAL["track_data"].items():
     for k, v in fields.items():
         set_td(act, ds, k, v["value"])
+for k, v in VAL.get("track_f1cg", {}).get("fields", {}).items():     # K4: Swofty's classic packages
+    set_track(act, k, v["value"])
 strings(act)
 (pk / "manifest.json").write_text(json.dumps(man, indent=1, ensure_ascii=False) + "\n")
 print({o["path"]: o["value"] for o in act["track_overrides"] if o["path"] in ("downForceLevel", "performance_type", "tyre_wear", "lb_min_time", "direction")})

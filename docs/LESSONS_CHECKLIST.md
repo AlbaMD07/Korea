@@ -33,9 +33,9 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | Another track's identity shipped unseen: an intro flag, banners (Dubai 61) | `pkg_audit.py` | done: no leftovers; 8 Losail resources dead by name (WARN) |
 | "Dead" or "foreign" was a tool's guess (Aragón 25) | confirm against EA's files before removing | needs EA's files |
 | Placeholder menu art (Dubai 70; Aragón 41) | decode and look at every UI texture | done: all 17, Korea's own, flags right; 3 menu pictures the same shot |
-| Duplicate crowd ids crashed the loading screen (Dubai 41) | unique ids, ≤ 120 a zone | open (K4 with any crowd change) |
+| Duplicate crowd ids crashed the loading screen (Dubai 41) | unique ids, ≤ 120 a zone | done: 968 zones, 0 duplicates, ≤ 97 |
 | Completeness against the donor (Dubai 69; Aragón 28) | `kuwaitpkg.completeness` | needs EA's files |
-| Markup type by type against EA (KMT 26 Nov; Dubai 132, 134) | `markup_audit.py` against Bahrain; turn assist, pass-by, whoosh, crowd excitement by EA's rule | needs Bahrain's files (K2) |
+| Markup type by type against EA (KMT 26 Nov; Dubai 132, 134; Korea 15) | inventory against Bahrain; every element typed | K4: pit exit typed, lock-ups and celebration by Bahrain's rule |
 | A markup reference that resolves to nothing (KMT 122) | every markup id resolves in the archive | open (K2 markup) |
 | The resource MD5 left stale after a change (Korea 2) | lint `integrity` | K1: PASS |
 
@@ -52,7 +52,7 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | Spikes (Dubai 66) | no step > 40 km/h | done: PASS (18.1) |
 | The generic car braking late (Dubai 73; Aragón 48; Delhi 14) | onset of every package within 7.5 m; `fom_gate` | K2: `fom_gate` PASS; onsets WARN (2025 McLaren +20 m in the T11–T12 complex, F2 +10 m) |
 | Braking modifiers ≠ 1.0; curvature outside 0.81–1.50 (Dubai 66) | every brake-line setting | open: K2 |
-| Safety car brake lines by order, not corner (KMT H102 / 115) | curvature per corner by radius (`sc_brakes.py`) | open: K2 |
+| Safety car brake lines by order, not corner (KMT H102 / 115) | curvature per corner by radius (`sc_brakes.py`) | K4: Bahrain's by radius (were 1.0) |
 | No brake line where a human brakes (Dubai 64) | every braking corner has a line | open: K2 |
 | Slider and `lb_min_time` taken for pace levers (Dubai 116–122) | race pace only through records, confirmed by a race | rule |
 | One race judged a lever (KMT 17, 21) | laps 2–5, the AI's own laps | rule |
@@ -86,7 +86,7 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | F1Garage facing (Aragón 40) | Bahrain's +11.5° | done: +10.9..+11.8° PASS |
 | Walls across garage mouths and paths (Dubai 118, 123, 128) | every path | done: 25 paths clear |
 | Pit gates off the ground (Dubai 119) | within 0.1 m | done: PASS |
-| Track and pit told apart by the track-space zones (KMT H111) | `pit_zones.py` against EA's | needs Bahrain's files |
+| Track and pit told apart by the track-space zones (KMT H111) | `pit_zones.py`, Aragón `pitvol` against EA's | done: PASS (30.5 m garage side) |
 | A tool copied from another track carries its assumptions (KMT H112) | run on a small case, draw it | rule |
 
 ## Collision, ground, scenery
@@ -95,14 +95,14 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 |---|---|---|
 | **Cells past ~1,024 dropped; a car falls through (KMT H41; Korea 1)** | lint `collision.cells` | K1: 1,115 → 829, same triangles |
 | Add by inserting into cells, not repacking (KMT H103 / 119) | any later collision addition | rule for K4 |
-| Invisible walls; barriers without collision (Dubai 58, 60) | `barrier_gaps` both ways | needs his barrier names mapped |
+| Invisible walls; barriers without collision (Dubai 58, 60; Korea 13) | both ways, walls drawn as lines | done: PASS (publish audit) |
 | Holes and steps (KMT 3–4; Dubai 13, 59) | lint `collision.*` | done: 119 holes off the road (FAIL), 0 steps; K4 proposal |
 | A lint check passed on nothing (KMT H102 / 114; Delhi 4) | count what each check measured | done: 7 not measured |
 | A probe number believed without a look (Dubai 37, 54) | the user's look in game | rule (no renders) |
 | A metric reads the track's shape as a defect (Dubai 133; Delhi 20) | test a metric on a known case | rule |
-| Start lights at the donor's place (Dubai 113) | 25–35 m ahead of pole, hung | open: measure in K2 |
+| Start lights at the donor's place (Dubai 113) | 25–35 m ahead of pole, hung | done: 27 m, 5.5 m up, on the gantry; a back-straight board proposed for removal |
 | Podium, crowd on roofs, crowd facing (Dubai 117, 131; Aragón 33–34) | against where EA puts them | the user's look in game |
-| Country flags dull or missing (Dubai 49, 79) | Korean flags trackside, full colours | open |
+| Country flags dull or missing (Dubai 49, 79; Korea 14) | Korean flags trackside, full colours | K4: 110 of 203 Korean |
 | Blocks along a line overlapping; a free-ground map incomplete (KMT H103 / 120–121) | for any placement | rule for K4 |
 | Marshals: count the stock track's first (Aragón 47) | `MarshalPlacement` against Bahrain (32) | needs Bahrain's files |
 
@@ -118,3 +118,12 @@ Status: **done** (checked; the result is in `reviews/KOREA_AUDIT.md`), **K1** (f
 | A drastic change unasked (Aragón 44) | propose with what it changes and costs; wait for a yes |
 | A shortcut not proved (Aragón 20, 23) | prove byte-identical or same checks |
 | `git add -A` staged a private build (Delhi 9) | exact ignore patterns; read `git status --short` before every commit |
+
+## Added by the publish audit (4 Dec 2026)
+
+| Mistake (source) | Check on Korea | Status |
+|---|---|---|
+| A paired field left at the copy slot's (Korea 16) | `MirrorSafetyCarOnGrid` with `PoleOnRight`; the pit limit with the limiter line and the pit sign | K4 |
+| An invented enumeration value (Korea 17) | EA's own value for the case | K4: nationality `default` |
+| Classic-car slider tables missed (Korea, finish_d2) | every `ai_track_difficulties` package the copy slot carries | K4: 24 scaled |
+| The broadcast map video, trivia (Dubai 132; KMT) | listed | KNOWN |
